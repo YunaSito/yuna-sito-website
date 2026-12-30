@@ -1,1675 +1,431 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-SG">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yuna Sito | Real Estate Agent, Singapore</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>Yuna Sito, HDB upgrader agent</title>
+<meta name="claude:search" content="A property agent's website for HDB owners in Singapore who want to upgrade to a condo, a new launch or a bigger flat. Visitors swipe through a sample report in a self-playing slider, estimate the cash proceeds from selling their flat in a calculator, browse new launch and upcoming condos in a separate tab, read common questions and request the report on WhatsApp. Warm stone and forest green with a serif headline. Also known as a real estate landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Upgrading from your HDB flat? Ask Yuna Sito of ERA for a personal report with your estimated value, nearby sales and a sell and buy timeline.">
+<meta property="og:title" content="Your HDB took you this far. Let us plan what comes next.">
+<meta property="og:description" content="Get a personal report with your estimated value, nearby sales and a sell and buy timeline, from Yuna Sito of ERA.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunasito.com/">
+<meta property="og:image" content="https://yunasito.com/img/yuna.jpg">
+<meta name="theme-color" content="#bdb3a6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2326382f'/%3E%3Cpath d='M8 8l8 9v8M24 8l-8 9' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Source+Serif+4:wght@600&display=swap">
 <style>
-  :root{
-    --navy:#2D2D2D;
-    --navy-soft:rgba(45,45,45,0.05);
-    --navy-soft-2:rgba(45,45,45,0.09);
-    --gold:#B8A4E3;
-    --gold-dark:#8A6FC9;
-    --champagne:#D4AF37;
-    --white:#FFFFFF;
-    --bg:#FFFFFF;
-    --text:#2D2D2D;
-    --text-muted:#6B6572;
-    --border:#EDE9F5;
-    --radius-sm:12px;
-    --radius-lg:16px;
-    --shadow-sm:0 2px 10px rgba(45,45,45,0.06);
-    --shadow-md:0 10px 30px rgba(45,45,45,0.08);
-    --shadow-lg:0 24px 60px rgba(45,45,45,0.14);
-  }
-
-  *{margin:0;padding:0;box-sizing:border-box;}
-
-  html{scroll-behavior:smooth;}
-
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    line-height:1.65;
-    overflow-x:hidden;
-    -webkit-font-smoothing:antialiased;
-  }
-
-  h1,h2,h3{
-    font-weight:700;
-    letter-spacing:-0.02em;
-    color:var(--navy);
-  }
-
-  a{color:inherit;text-decoration:none;}
-  button{font-family:inherit;}
-
-  ::selection{background:var(--gold);color:var(--white);}
-
-  .accent{color:var(--gold);}
-
-  /* container */
-  .container{
-    max-width:1160px;
-    margin:0 auto;
-    padding:0 6%;
-  }
-
-  /* NAV */
-  header{
-    position:sticky;
-    top:0;
-    z-index:100;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 6%;
-    background:rgba(255,255,255,0.8);
-    backdrop-filter:blur(14px);
-    -webkit-backdrop-filter:blur(14px);
-    border-bottom:1px solid transparent;
-    transition:border-color 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
-  }
-  header.scrolled{
-    border-bottom:1px solid var(--border);
-    background:rgba(255,255,255,0.9);
-    box-shadow:var(--shadow-sm);
-  }
-  .logo{
-    font-size:1.15rem;
-    font-weight:700;
-    letter-spacing:-0.01em;
-    color:var(--navy);
-    display:flex;
-    align-items:center;
-    gap:8px;
-  }
-  .logo .dot{width:7px; height:7px; border-radius:50%; background:var(--gold); display:inline-block;}
-
-  nav ul{
-    list-style:none;
-    display:flex;
-    align-items:center;
-    gap:2.4rem;
-  }
-  nav a{
-    font-size:0.92rem;
-    font-weight:500;
-    color:var(--text-muted);
-    position:relative;
-    padding-bottom:4px;
-    transition:color 0.25s ease;
-  }
-  nav a::after{
-    content:'';
-    position:absolute;
-    left:0;bottom:0;
-    width:0;height:2px;
-    border-radius:2px;
-    background:var(--gold);
-    transition:width 0.25s ease;
-  }
-  nav a:hover{color:var(--navy);}
-  nav a:hover::after{width:100%;}
-  .nav-cta{
-    background:var(--navy);
-    color:var(--white) !important;
-    padding:0.65rem 1.4rem;
-    border-radius:var(--radius-sm);
-    font-weight:600;
-    transition:transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-  }
-  .nav-cta::after{display:none;}
-  .nav-cta:hover{background:#7A5FBF; transform:translateY(-2px); box-shadow:var(--shadow-md);}
-
-  .nav-toggle{
-    display:none;
-    flex-direction:column;
-    gap:5px;
-    cursor:pointer;
-    z-index:110;
-  }
-  .nav-toggle span{
-    width:24px;height:2px;
-    border-radius:2px;
-    background:var(--navy);
-    transition:all 0.3s ease;
-  }
-
-  /* BUTTONS */
-  .btn{
-    display:inline-flex;
-    align-items:center;
-    gap:0.5rem;
-    padding:1rem 2.1rem;
-    border-radius:var(--radius-sm);
-    font-size:0.95rem;
-    font-weight:600;
-    cursor:pointer;
-    border:none;
-    transition:transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
-  }
-  .btn-primary{
-    background:var(--navy);
-    color:var(--white);
-    box-shadow:var(--shadow-md);
-  }
-  .btn-primary:hover{background:#7A5FBF; transform:translateY(-3px); box-shadow:var(--shadow-lg);}
-  .btn-secondary{
-    background:var(--white);
-    color:var(--navy);
-    border:1px solid var(--border);
-  }
-  .btn-secondary:hover{border-color:var(--navy); transform:translateY(-3px); box-shadow:var(--shadow-sm);}
-
-  /* HERO */
-  .hero{
-    padding:7rem 6% 6rem;
-    max-width:1160px;
-    margin:0 auto;
-    display:grid;
-    grid-template-columns:1.05fr 0.95fr;
-    gap:4rem;
-    align-items:center;
-  }
-  .hero-eyebrow{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    font-size:0.8rem;
-    font-weight:600;
-    letter-spacing:0.06em;
-    text-transform:uppercase;
-    color:var(--gold-dark);
-    background:rgba(184,164,227,0.12);
-    padding:0.5rem 1rem;
-    border-radius:999px;
-    margin-bottom:1.6rem;
-    opacity:0;
-    animation:fadeUp 0.8s ease forwards 0.1s;
-  }
-  .hero h1{
-    font-size:clamp(2.6rem, 4.6vw, 3.9rem);
-    line-height:1.08;
-    opacity:0;
-    animation:fadeUp 0.8s ease forwards 0.25s;
-  }
-  .hero-title{
-    margin-top:0.9rem;
-    font-size:1.05rem;
-    font-weight:600;
-    color:var(--text-muted);
-    opacity:0;
-    animation:fadeUp 0.8s ease forwards 0.4s;
-  }
-  .hero-tagline{
-    max-width:560px;
-    margin-top:1.4rem;
-    font-size:1.1rem;
-    color:var(--text-muted);
-    opacity:0;
-    animation:fadeUp 0.8s ease forwards 0.55s;
-  }
-  .hero-actions{
-    display:flex;
-    align-items:center;
-    gap:1.2rem;
-    margin-top:2.4rem;
-    flex-wrap:wrap;
-    opacity:0;
-    animation:fadeUp 0.8s ease forwards 0.7s;
-  }
-
-  .hero-visual{
-    position:relative;
-    aspect-ratio:4/5;
-    border-radius:var(--radius-lg);
-    box-shadow:var(--shadow-lg);
-    overflow:hidden;
-    opacity:0;
-    animation:fadeUp 0.9s ease forwards 0.4s;
-  }
-  .hero-visual img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-  }
-  @keyframes fadeUp{
-    from{opacity:0; transform:translateY(20px);}
-    to{opacity:1; transform:translateY(0);}
-  }
-
-  /* SECTION SHARED */
-  section{
-    padding:6.5rem 6%;
-    max-width:1160px;
-    margin:0 auto;
-  }
-  .section-label{
-    font-size:0.8rem;
-    font-weight:600;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
-    color:var(--gold-dark);
-    text-align:center;
-    margin-bottom:0.9rem;
-  }
-  .section-title{
-    text-align:center;
-    font-size:clamp(1.9rem, 3.2vw, 2.6rem);
-    margin-bottom:1rem;
-  }
-  .section-intro{
-    text-align:center;
-    max-width:580px;
-    margin:0 auto 4rem;
-    color:var(--text-muted);
-    font-size:1.05rem;
-  }
-
-  .card{
-    background:var(--white);
-    border:1px solid var(--border);
-    border-radius:var(--radius-lg);
-    box-shadow:var(--shadow-sm);
-    transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-  }
-  .card:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:transparent;}
-
-  /* ABOUT */
-  .about-wrap{
-    display:grid;
-    grid-template-columns:0.85fr 1.15fr;
-    gap:4rem;
-    align-items:center;
-  }
-  .about-portrait{
-    aspect-ratio:4/5;
-    border-radius:var(--radius-lg);
-    background:linear-gradient(160deg, #FFFFFF 0%, #F1F3F7 100%);
-    box-shadow:var(--shadow-md);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    position:relative;
-    overflow:hidden;
-  }
-  .about-portrait img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-  }
-  .about-text p{
-    color:var(--text-muted);
-    margin-bottom:1.2rem;
-    font-size:1.02rem;
-  }
-  .about-text .about-greeting{
-    color:var(--navy);
-    font-size:1.3rem;
-    font-weight:700;
-    margin-bottom:1rem;
-  }
-
-  /* SERVICES */
-  .services-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1.6rem;
-  }
-  .service-card{
-    padding:2.4rem 2rem;
-    text-align:left;
-  }
-  .service-icon{
-    width:52px;height:52px;
-    border-radius:14px;
-    background:rgba(184,164,227,0.12);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:var(--gold-dark);
-    margin-bottom:1.6rem;
-  }
-  .service-icon svg{width:24px; height:24px;}
-  .service-card h3{
-    font-size:1.15rem;
-    margin-bottom:0.7rem;
-  }
-  .service-card p{
-    font-size:0.95rem;
-    color:var(--text-muted);
-  }
-
-  /* INSTAGRAM */
-  .instagram-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1.4rem;
-    align-items:start;
-  }
-  .ig-post-card{
-    overflow:hidden;
-    display:flex;
-    flex-direction:column;
-  }
-  .ig-post-card img{
-    width:100%;
-    aspect-ratio:1/1;
-    object-fit:cover;
-    display:block;
-  }
-  .ig-post-caption{
-    padding:1.6rem;
-  }
-  .ig-post-caption p{
-    font-size:0.9rem;
-    line-height:1.6;
-    color:var(--text-muted);
-  }
-  .ig-hashtags{color:var(--gold-dark); font-weight:600;}
-  .ig-post-link{
-    display:inline-block;
-    margin-top:1rem;
-    font-size:0.85rem;
-    font-weight:600;
-    color:var(--gold-dark);
-  }
-  .ig-post-link:hover{color:var(--gold);}
-  .section-intro a{color:var(--gold-dark); font-weight:600;}
-
-  /* VIDEOS */
-  .videos-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1.4rem;
-  }
-  .video-card{
-    position:relative;
-    display:block;
-    aspect-ratio:9/16;
-    border-radius:var(--radius-lg);
-    overflow:hidden;
-    box-shadow:var(--shadow-sm);
-    background:#000;
-    transition:transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  .video-card:hover{transform:translateY(-6px); box-shadow:var(--shadow-lg);}
-  .video-card .video-el{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-    background:#000;
-  }
-  .video-card .video-overlay{
-    position:absolute;
-    inset:0;
-    background:linear-gradient(180deg, rgba(45,45,45,0.05) 0%, rgba(45,45,45,0.6) 100%);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    cursor:pointer;
-    border:none;
-    padding:0;
-    transition:opacity 0.3s ease;
-  }
-  .video-card.playing .video-overlay{opacity:0; pointer-events:none;}
-  .video-card .play-btn{
-    width:50px;height:50px;
-    border-radius:50%;
-    background:rgba(255,255,255,0.94);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:var(--navy);
-    box-shadow:var(--shadow-md);
-    border:none;
-    cursor:pointer;
-    transition:transform 0.3s ease;
-  }
-  .video-card:hover .play-btn{transform:scale(1.12);}
-  .video-card .play-btn svg{width:18px; height:18px; margin-left:2px;}
-  .video-card .tiktok-badge{
-    position:absolute;
-    top:0.8rem; right:0.8rem;
-    width:28px;height:28px;
-    border-radius:50%;
-    background:rgba(255,255,255,0.94);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:var(--navy);
-    pointer-events:none;
-  }
-  .video-card.playing .tiktok-badge{display:none;}
-  .video-card .tiktok-badge svg{width:13px; height:13px;}
-
-  /* TESTIMONIAL */
-  .testimonial{
-    padding:6.5rem 6%;
-  }
-  .testimonial-card{
-    max-width:760px;
-    margin:0 auto;
-    padding:3.5rem 3rem;
-    text-align:center;
-  }
-  .quote-mark{
-    font-size:3.5rem;
-    font-weight:800;
-    color:var(--champagne);
-    line-height:1;
-    margin-bottom:0.5rem;
-    font-family:Georgia, serif;
-  }
-  .testimonial blockquote{
-    font-size:clamp(1.15rem, 2vw, 1.4rem);
-    color:var(--navy);
-    line-height:1.6;
-    font-weight:500;
-  }
-  .testimonial cite{
-    display:block;
-    margin-top:1.8rem;
-    font-style:normal;
-    font-size:0.85rem;
-    font-weight:600;
-    color:var(--text-muted);
-  }
-
-  /* MARKET INTEL */
-  .intel-tabs{
-    display:flex;
-    justify-content:center;
-    gap:0.4rem;
-    flex-wrap:wrap;
-    margin-bottom:4rem;
-    position:sticky;
-    top:var(--intel-tabs-top, 76px);
-    z-index:20;
-    padding:0.9rem;
-    background:rgba(255,255,255,0.9);
-    backdrop-filter:blur(10px);
-    -webkit-backdrop-filter:blur(10px);
-    border-radius:var(--radius-lg);
-    border:1px solid var(--border);
-    max-width:fit-content;
-    margin-left:auto;
-    margin-right:auto;
-  }
-  .intel-tab{
-    background:transparent;
-    border:none;
-    color:var(--text-muted);
-    padding:0.75rem 1.5rem;
-    border-radius:var(--radius-sm);
-    font-size:0.85rem;
-    font-weight:600;
-    cursor:pointer;
-    transition:all 0.25s ease;
-    font-family:inherit;
-    display:inline-block;
-  }
-  .intel-tab:hover{color:var(--navy);}
-  .intel-tab.active{
-    background:var(--navy);
-    color:var(--white);
-    box-shadow:var(--shadow-sm);
-  }
-
-  .intel-panel{
-    scroll-margin-top:calc(var(--intel-tabs-top, 76px) + 100px);
-    padding-top:1rem;
-  }
-  .intel-panel + .intel-panel{
-    margin-top:5rem;
-    padding-top:3rem;
-    border-top:1px solid var(--border);
-  }
-  .intel-panel-title{
-    text-align:center;
-    font-size:1.5rem;
-    margin-bottom:2.4rem;
-  }
-
-  /* rates */
-  .rates-grid{
-    display:grid;
-    grid-template-columns:repeat(4, 1fr);
-    gap:1.2rem;
-  }
-  .rate-card{
-    padding:2.1rem 1.5rem;
-    text-align:center;
-  }
-  .rate-card .rate-type{
-    font-size:0.75rem;
-    font-weight:600;
-    letter-spacing:0.04em;
-    text-transform:uppercase;
-    color:var(--gold-dark);
-    margin-bottom:0.8rem;
-  }
-  .rate-card .rate-value{
-    font-size:2rem;
-    font-weight:700;
-    color:var(--navy);
-  }
-  .rate-card .rate-note{
-    font-size:0.8rem;
-    color:var(--text-muted);
-    margin-top:0.6rem;
-  }
-  .intel-disclaimer{
-    text-align:center;
-    font-size:0.85rem;
-    color:var(--text-muted);
-    margin-top:2rem;
-  }
-  .intel-disclaimer a{color:var(--navy); font-weight:600; border-bottom:1px solid var(--gold);}
-
-  /* calculator */
-  .calculator-wrap{
-    display:grid;
-    grid-template-columns:1.1fr 0.9fr;
-    gap:0;
-    padding:0;
-    overflow:hidden;
-  }
-  .calc-inputs{padding:2.8rem;}
-  .calc-field{margin-bottom:1.8rem;}
-  .calc-field:last-child{margin-bottom:0;}
-  .calc-field-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    margin-bottom:0.8rem;
-  }
-  .calc-field-head label{
-    font-size:0.85rem;
-    font-weight:600;
-    color:var(--text-muted);
-  }
-  .calc-field-head .calc-val{
-    color:var(--navy);
-    font-weight:700;
-    font-size:1rem;
-  }
-  .calc-field input[type="range"]{
-    width:100%;
-    -webkit-appearance:none;
-    appearance:none;
-    height:4px;
-    border-radius:4px;
-    background:var(--border);
-    outline:none;
-  }
-  .calc-field input[type="range"]::-webkit-slider-thumb{
-    -webkit-appearance:none;
-    appearance:none;
-    width:18px;height:18px;
-    border-radius:50%;
-    background:var(--gold);
-    cursor:pointer;
-    box-shadow:0 2px 8px rgba(184,164,227,0.5);
-    border:3px solid var(--white);
-  }
-  .calc-field input[type="range"]::-moz-range-thumb{
-    width:18px;height:18px;
-    border:3px solid var(--white);
-    border-radius:50%;
-    background:var(--gold);
-    cursor:pointer;
-    box-shadow:0 2px 8px rgba(184,164,227,0.5);
-  }
-
-  .calc-results{
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    gap:1.6rem;
-    padding:2.8rem;
-    background:var(--navy-soft);
-  }
-  .result-item .result-label{
-    font-size:0.75rem;
-    font-weight:600;
-    letter-spacing:0.03em;
-    text-transform:uppercase;
-    color:var(--text-muted);
-    margin-bottom:0.4rem;
-  }
-  .result-item .result-value{
-    font-size:1.7rem;
-    font-weight:700;
-    color:var(--navy);
-  }
-  .result-item.primary .result-value{font-size:2.3rem; color:var(--champagne);}
-
-  /* market updates */
-  .market-news-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1.6rem;
-  }
-  .news-card{
-    padding:2.1rem;
-  }
-  .news-card .news-date{
-    display:inline-block;
-    font-size:0.72rem;
-    font-weight:600;
-    letter-spacing:0.03em;
-    text-transform:uppercase;
-    color:var(--gold-dark);
-    background:rgba(184,164,227,0.12);
-    padding:0.35rem 0.8rem;
-    border-radius:999px;
-    margin-bottom:1.1rem;
-  }
-  .news-card h3{
-    font-size:1.05rem;
-    margin-bottom:0.8rem;
-    line-height:1.4;
-  }
-  .news-card p{
-    font-size:0.9rem;
-    color:var(--text-muted);
-  }
-
-  /* live transactions */
-  .txn-controls{
-    display:flex;
-    justify-content:center;
-    margin-bottom:2rem;
-  }
-  .txn-search-wrap{
-    position:relative;
-    width:100%;
-    max-width:420px;
-  }
-  .txn-search-wrap svg{
-    position:absolute;
-    left:1.1rem; top:50%;
-    transform:translateY(-50%);
-    width:17px; height:17px;
-    color:var(--text-muted);
-  }
-  .txn-controls input{
-    width:100%;
-    background:var(--white);
-    border:1px solid var(--border);
-    border-radius:var(--radius-sm);
-    color:var(--text);
-    padding:0.85rem 1.2rem 0.85rem 2.6rem;
-    font-family:inherit;
-    font-size:0.92rem;
-    outline:none;
-    transition:border-color 0.25s ease, box-shadow 0.25s ease;
-  }
-  .txn-controls input::placeholder{color:var(--text-muted);}
-  .txn-controls input:focus{border-color:var(--gold); box-shadow:0 0 0 4px rgba(184,164,227,0.15);}
-
-  .txn-table-wrap{
-    overflow-x:auto;
-    padding:0;
-  }
-  .txn-table-wrap table{
-    width:100%;
-    border-collapse:collapse;
-    font-size:0.88rem;
-  }
-  .txn-table-wrap th{
-    background:var(--navy-soft);
-    color:var(--navy);
-    text-transform:uppercase;
-    letter-spacing:0.04em;
-    font-size:0.7rem;
-    font-weight:700;
-    text-align:left;
-    padding:1rem 1.3rem;
-    white-space:nowrap;
-  }
-  .txn-table-wrap td{
-    padding:0.9rem 1.3rem;
-    border-top:1px solid var(--border);
-    color:var(--text-muted);
-    white-space:nowrap;
-  }
-  .txn-table-wrap tbody tr:hover td{background:rgba(184,164,227,0.06); color:var(--navy);}
-  .txn-status{
-    display:none;
-    text-align:center;
-    padding:3rem;
-    color:var(--text-muted);
-    font-size:0.9rem;
-  }
-  .txn-meta{
-    text-align:center;
-    font-size:0.82rem;
-    color:var(--text-muted);
-    margin-top:1.2rem;
-  }
-
-  @media (max-width:860px){
-    .rates-grid{grid-template-columns:repeat(2, 1fr);}
-    .calculator-wrap{grid-template-columns:1fr;}
-    .market-news-grid{grid-template-columns:1fr;}
-  }
-
-  /* CONTACT */
-  .contact-wrap{
-    display:grid;
-    grid-template-columns:1.1fr 0.9fr;
-    gap:2rem;
-    align-items:start;
-  }
-  .contact-form-card{padding:2.8rem;}
-  .contact-form{
-    display:flex;
-    flex-direction:column;
-    gap:1.2rem;
-  }
-  .contact-form input,
-  .contact-form textarea{
-    width:100%;
-    background:var(--bg);
-    border:1px solid var(--border);
-    border-radius:var(--radius-sm);
-    color:var(--text);
-    padding:0.9rem 1.1rem;
-    font-family:inherit;
-    font-size:0.95rem;
-    outline:none;
-    transition:border-color 0.25s ease, box-shadow 0.25s ease;
-  }
-  .contact-form input::placeholder,
-  .contact-form textarea::placeholder{
-    color:var(--text-muted);
-  }
-  .contact-form input:focus,
-  .contact-form textarea:focus{
-    border-color:var(--gold);
-    box-shadow:0 0 0 4px rgba(184,164,227,0.15);
-    background:var(--white);
-  }
-  .contact-form textarea{resize:none; min-height:110px;}
-  .hp-field{position:absolute; left:-9999px; top:-9999px;}
-  .contact-form .btn-primary{align-self:flex-start;}
-
-  .contact-info{
-    display:flex;
-    flex-direction:column;
-    gap:1.6rem;
-    padding:2.8rem;
-  }
-  .contact-info-item{
-    display:flex;
-    align-items:flex-start;
-    gap:1rem;
-    text-align:left;
-  }
-  .contact-info-item .icon-wrap{
-    width:42px;height:42px;
-    border-radius:12px;
-    background:rgba(184,164,227,0.12);
-    color:var(--gold-dark);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    flex-shrink:0;
-  }
-  .contact-info-item .icon-wrap svg{width:19px; height:19px;}
-  .contact-info .label{
-    font-size:0.72rem;
-    font-weight:600;
-    letter-spacing:0.04em;
-    text-transform:uppercase;
-    color:var(--text-muted);
-    margin-bottom:0.3rem;
-  }
-  .contact-info .value{
-    color:var(--navy);
-    font-size:0.98rem;
-    font-weight:600;
-  }
-  a.value{
-    display:inline-block;
-    transition:color 0.25s ease;
-  }
-  a.value:hover{color:var(--gold-dark);}
-
-  /* WHATSAPP FLOAT */
-  .whatsapp-float{
-    position:fixed;
-    right:2rem;
-    bottom:2rem;
-    width:58px;
-    height:58px;
-    border-radius:50%;
-    background:#25D366;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    z-index:300;
-    box-shadow:var(--shadow-lg);
-    transition:transform 0.3s ease;
-  }
-  .whatsapp-float:hover{transform:scale(1.08);}
-  .whatsapp-float svg{width:28px; height:28px; fill:#fff;}
-
-  .instagram-float{
-    position:fixed;
-    right:2rem;
-    bottom:6.5rem;
-    width:58px;
-    height:58px;
-    border-radius:50%;
-    background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    z-index:300;
-    box-shadow:var(--shadow-lg);
-    transition:transform 0.3s ease;
-  }
-  .instagram-float:hover{transform:scale(1.08);}
-  .instagram-float svg{width:26px; height:26px; fill:#fff;}
-
-  .form-msg{
-    margin-top:0.4rem;
-    font-size:0.88rem;
-    font-weight:600;
-    color:var(--gold-dark);
-    min-height:1.2em;
-  }
-
-  /* FOOTER */
-  footer{
-    padding:3rem 6%;
-    text-align:center;
-    border-top:1px solid var(--border);
-    color:var(--text-muted);
-    font-size:0.85rem;
-  }
-  footer .logo{
-    display:flex;
-    justify-content:center;
-    margin-bottom:0.8rem;
-    font-size:1.05rem;
-  }
-
-  /* reveal on scroll */
-  .reveal{
-    opacity:0;
-    transform:translateY(24px);
-    transition:opacity 0.8s ease, transform 0.8s ease;
-  }
-  .reveal.visible{
-    opacity:1;
-    transform:translateY(0);
-  }
-
-  /* RESPONSIVE */
-  @media (max-width:860px){
-    .hero{grid-template-columns:1fr; text-align:center; padding-top:5.5rem;}
-    .hero-actions{justify-content:center;}
-    .hero-tagline{margin-left:auto; margin-right:auto;}
-    .hero-visual{order:-1; max-width:340px; margin:0 auto;}
-    .about-wrap{grid-template-columns:1fr;}
-    .services-grid{grid-template-columns:1fr;}
-    .contact-wrap{grid-template-columns:1fr;}
-    .videos-grid{grid-template-columns:repeat(2, 1fr);}
-    .instagram-grid{grid-template-columns:1fr; max-width:420px; margin:0 auto;}
-  }
-  @media (max-width:480px){
-    .videos-grid{grid-template-columns:1fr; max-width:280px; margin:0 auto;}
-  }
-  @media (max-width:720px){
-    nav ul{
-      position:fixed;
-      top:0;right:0;
-      height:100vh;
-      width:75%;
-      max-width:300px;
-      background:var(--white);
-      flex-direction:column;
-      justify-content:center;
-      align-items:flex-start;
-      padding:0 3rem;
-      gap:2rem;
-      transform:translateX(100%);
-      transition:transform 0.4s ease;
-      box-shadow:var(--shadow-lg);
-    }
-    nav ul.open{transform:translateX(0);}
-    .nav-toggle{display:flex;}
-    .nav-cta{display:none;}
-    .whatsapp-float{width:52px; height:52px; right:1.2rem; bottom:1.2rem;}
-    .whatsapp-float svg{width:25px; height:25px;}
-    .instagram-float{width:52px; height:52px; right:1.2rem; bottom:5.2rem;}
-    .instagram-float svg{width:24px; height:24px;}
-  }
+:root{color-scheme:light;--ink:#26382f;--soft:#54685e;--deep:#26382f;--stone:#d9d1c6;--pale:#f5f2ed;--line:#d5ccc0;--sand:#ead9bd;--serif:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.015em}h1{font-size:clamp(35px,4.7vw,60px);line-height:1.06}h2{font-size:clamp(30px,3.9vw,46px)}h3{font-size:21px;line-height:1.25}
+img{max-width:100%;display:block}a{color:inherit}
+.band{padding:clamp(48px,7vw,92px) max(20px,calc((100% - 1160px)/2))}
+.lead{font-size:18px;color:var(--soft);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:3px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:#1a2620}.btn.alt{background:none;color:var(--deep);box-shadow:inset 0 0 0 1px var(--deep)}.btn.alt:hover{background:#ffffff40}
+:focus-visible{outline:3px solid #a8622f;outline-offset:3px}
+small,.note{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<svg style="display:none" aria-hidden="true">
-  <symbol id="icon-skyline" viewBox="0 0 200 140" fill="none" stroke="currentColor" stroke-width="2">
-    <rect x="18" y="60" width="28" height="70"/>
-    <rect x="54" y="34" width="32" height="96"/>
-    <rect x="94" y="50" width="26" height="80"/>
-    <rect x="128" y="20" width="34" height="110"/>
-    <rect x="170" y="70" width="18" height="60"/>
-    <line x1="62" y1="48" x2="78" y2="48"/>
-    <line x1="62" y1="62" x2="78" y2="62"/>
-    <line x1="62" y1="76" x2="78" y2="76"/>
-    <line x1="134" y1="36" x2="156" y2="36"/>
-    <line x1="134" y1="50" x2="156" y2="50"/>
-    <line x1="134" y1="64" x2="156" y2="64"/>
-  </symbol>
-  <symbol id="icon-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 11l9-8 9 8"/>
-    <path d="M5 10v10h14V10"/>
-    <path d="M9 20v-6h6v6"/>
-  </symbol>
-  <symbol id="icon-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.59 3H4a1 1 0 0 0-1 1v5.59a2 2 0 0 0 .59 1.41l9.59 9.59a2 2 0 0 0 2.82 0l4.59-4.59a2 2 0 0 0 0-2.82z"/>
-    <circle cx="7.5" cy="7.5" r="1.5"/>
-  </symbol>
-  <symbol id="icon-trending" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="3 17 9 11 13 15 21 7"/>
-    <polyline points="14 7 21 7 21 14"/>
-  </symbol>
-  <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3" y="5" width="18" height="14" rx="2"/>
-    <path d="M3 7l9 6 9-6"/>
-  </symbol>
-  <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
-  </symbol>
-  <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-    <circle cx="12" cy="10" r="3"/>
-  </symbol>
-  <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="11" cy="11" r="8"/>
-    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-  </symbol>
-  <symbol id="icon-play" viewBox="0 0 24 24" fill="currentColor">
-    <polygon points="6 4 20 12 6 20 6 4"/>
-  </symbol>
-  <symbol id="icon-tiktok" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M16.5 3h-3v11.6a2.9 2.9 0 1 1-2.4-2.86V8.6a6 6 0 1 0 5.4 5.97V9.8a7.7 7.7 0 0 0 4 1.12V7.9a4.7 4.7 0 0 1-4-2.7z"/>
-  </symbol>
-</svg>
+<style>
+header{position:sticky;top:0;z-index:5;background:#bdb3a6;display:flex;align-items:center;gap:24px;min-height:64px;padding:8px max(20px,calc((100% - 1160px)/2))}
+header b{font-family:var(--serif);font-weight:600;font-size:23px;margin-right:auto}header b a{text-decoration:none}header nav{display:flex;gap:24px}
+header nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}header nav a:hover{text-decoration:underline}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.hero{background:linear-gradient(#bdb3a6,#b3a99c);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.hero>div{padding:clamp(40px,6vw,84px) clamp(24px,4vw,64px) clamp(40px,6vw,84px) max(20px,calc((100vw - 1160px)/2));align-self:center}
+.hero p{font-size:18px;max-width:46ch;margin:20px 0 28px}
+.hero .go{display:flex;flex-wrap:wrap;gap:12px}
+.hero .who{font-size:15px;margin:26px 0 0}
+.hero img{-webkit-mask-image:linear-gradient(90deg,#0000,#000 28%,#000 80%,#0000);mask-image:linear-gradient(90deg,#0000,#000 28%,#000 80%,#0000);width:100%;height:100%;max-height:640px;object-fit:cover;object-position:50% 22%}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.7fr);gap:18px 28px;background:var(--pale);padding:24px max(20px,calc((100% - 1160px)/2));font-size:15px;line-height:1.4;color:var(--soft)}.trust b{display:block;font-size:17px;color:var(--ink)}
+#menu{display:none;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 14px;border:1px solid var(--deep);border-radius:3px;background:none;color:var(--ink);cursor:pointer}header nav a.here{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}[hidden]{display:none!important}
+@media(max-width:960px){#menu{display:block}header{gap:10px}header nav{display:none}header nav.open{display:grid;gap:0;position:absolute;inset:100% 0 auto;background:#bdb3a6;padding:6px 20px 16px;box-shadow:0 12px 20px #0002}header nav.open a{padding:13px 0;font-size:17px;border-top:1px solid #a89d8f}}
+@media(max-width:380px){header b{font-size:20px}header .btn{padding:8px 12px}#menu{padding:0 10px}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding:34px 20px 30px}.hero p{margin:14px 0 20px;font-size:17px}.hero .btn{width:100%}.hero .alt{min-height:44px;padding:6px;box-shadow:none;text-decoration:underline}.hero .who{margin-top:12px}.hero img{height:360px;object-position:50% 25%}.trust{grid-template-columns:1fr 1fr}.trust div:first-child{display:none}.trust div:last-child{grid-column:1/-1}}
 
-<header id="siteHeader">
-  <div class="logo"><span class="dot"></span>Yuna Sito</div>
-  <nav>
-    <ul id="navMenu">
-      <li><a href="#about">About</a></li>
-      <li><a href="#videos">Videos</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#market-intel">Market Intel</a></li>
-      <li><a href="#testimonial">Reviews</a></li>
-      <li><a href="#contact" class="nav-cta">Contact</a></li>
-    </ul>
-  </nav>
-  <div class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-    <span></span><span></span><span></span>
-  </div>
+</style>
+<header>
+  <b><a href="#top">Yuna Sito</a></b>
+  <nav aria-label="Main" id="nav"><a href="#numbers">Calculator</a><a href="#report">Your report</a><a href="#routes">Upgrade routes</a><a href="#new-launches">New launches</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="#contact">Get my report</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
-
+<main id="top">
 <section class="hero">
   <div>
-    <div class="hero-eyebrow">Singapore Real Estate</div>
-    <h1>Yuna <span class="accent">Sito</span></h1>
-    <div class="hero-title">Real Estate Agent</div>
-    <p class="hero-tagline">Whether you're selling your home, searching for your next property, upgrading, investing, or renting, I'm here to make your property journey simple, strategic, and stress-free with honest advice and dedicated support from start to finish.</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn btn-primary">Book a Consultation →</a>
-      <a href="#market-intel" class="btn btn-secondary">Explore Market Intel</a>
+    <h1>Your HDB took you this far. Let us plan what comes next.</h1>
+    <p>A personal report with your flat's estimated value, nearby sales, and a timeline to sell and buy together.</p>
+    <div class="go"><a class="btn" href="https://wa.me/6596942445?text=Hi%20Yuna%2C%20I%27d%20like%20an%20upgrade%20report%20for%20my%20HDB%20flat.">Get my flat's report</a><a class="btn alt" href="#numbers">Estimate my cash proceeds</a></div>
+    <p class="who"><strong>Yuna Sito</strong>, property consultant, ERA Singapore</p>
+  </div>
+  <img src="img/yuna.jpg" width="659" height="895" alt="Yuna Sito, property consultant">
+</section>
+<div class="trust"><div><b>ERA Singapore</b>Property consultant</div><div><b>24 areas</b>closed across Singapore</div><div><b>Top 50 Achievers</b>Kenny Neo Advisory</div><div><b>Top 100 of 4,000+ agents</b>Preeminent Group, Singapore's largest real estate group and #1 champion group in ERA</div></div>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px;align-items:start}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min-height:48px;padding:10px 12px;border:1px solid #918a80;border-radius:3px;background:#fff;color:var(--ink)}
+.f h3{grid-column:1/-1}.f h3+*{margin-top:0}.f .w{grid-column:1/-1}
+.out{background:var(--stone);border-radius:3px;padding:clamp(22px,3vw,34px)}
+.out .big{font-family:var(--serif);font-size:clamp(40px,5vw,58px);font-weight:600;line-height:1.1;letter-spacing:-.03em}
+.out dl{margin:20px 0 0}.out dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #b7ab9b}
+.out dd{margin:0;flex:none;font-weight:700;white-space:nowrap}.out .sum{font-size:18px}
+#verdict{margin-top:18px;padding:14px 16px;background:#fff;border-radius:3px;font-weight:500}
+@media(max-width:780px){.calc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.f{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="numbers">
+  <h2>Your sale price is not your cash in hand</h2>
+  <p class="lead">Your loan and your CPF are paid back first. Key in your own figures to see what is left. The numbers shown are a sample.</p>
+  <div class="calc">
+    <form class="f" id="calc" onsubmit="return false">
+      <label class="w" for="sale">Expected sale price (S$)<input id="sale" inputmode="numeric" value="750,000"></label>
+      <label class="w" for="owed">Outstanding loan (S$)<input id="owed" inputmode="numeric" value="220,000"></label>
+      <h3>CPF used + accrued interest</h3>
+      <label for="cpfh">Husband (S$)<input id="cpfh" inputmode="numeric" value="100,000"></label>
+      <label for="cpfw">Wife (S$)<input id="cpfw" inputmode="numeric" value="80,000"></label>
+    </form>
+    <div class="out" aria-live="polite">
+      <p>Estimated cash proceeds</p><p class="big" id="cash"></p>
+      <dl id="rows"></dl><p id="verdict"></p>
+      <p style="margin:18px 0 12px">Not sure what your flat could sell for? Your report shows an estimated value based on nearby sales.</p><a class="btn" href="#contact">Request my report</a>
     </div>
   </div>
-  <div class="hero-visual">
-    <img src="images/yuna-photo.jpg" alt="Yuna Sito, real estate agent in Singapore">
-  </div>
+  <p class="note" style="margin-top:24px;max-width:85ch">Estimate only, before agent commission, legal fees and other selling costs. Your CPF refund goes back to your CPF accounts, not to you in cash. Check the exact CPF amounts in your CPF accounts and the loan balance with HDB or your bank. Sole owner? Enter 0 for the other person.</p>
 </section>
 
-<section id="about">
-  <div class="section-label">About</div>
-  <div class="about-wrap">
-    <div class="about-portrait reveal">
-      <img src="images/yuna-about-photo.jpg" alt="Yuna Sito, real estate agent in Singapore">
-    </div>
-    <div class="about-text reveal">
-      <p class="about-greeting">Hi, I'm Yuna Sito.</p>
-      <p>I believe every property decision is one of the biggest financial commitments you'll make, and having the right guidance can make all the difference. Whether you're buying, selling, investing, or renting, my goal is to help you make informed decisions with confidence while ensuring your property journey is smooth, strategic, and stress-free.</p>
-      <p>Previously, I worked as a full-time Quality Engineer before taking a leap of faith to pursue my passion as a real estate consultant in Singapore. Today, I'm a property consultant with ERA Singapore, currently with Preeminent Group, the No. 1 group in ERA Singapore.</p>
-      <p>I believe every successful transaction comes down to careful planning, honest advice, effective marketing, and strong negotiation. Every client has different goals, and I'm committed to providing a strategy that's tailored to achieve the best possible outcome.</p>
-    </div>
+<style>
+#report{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,5vw,64px);align-items:center}
+#report .lead{color:#d3dcd8}#report .has{list-style:none;padding:0;margin:26px 0}#report .has li{padding:12px 0;border-top:1px solid #466857;color:#d3dcd8}#report .has strong{color:#fff;display:block;font-size:18px}
+#report .btn{background:var(--sand);color:var(--ink)}#report .btn:hover{background:#f6ecdc}#report :focus-visible{outline-color:var(--sand)}
+#track{list-style:none;margin:0;padding:0;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:3px}#track::-webkit-scrollbar{display:none}
+#track li{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}#track p{margin-top:14px;color:#d3dcd8}#track strong{color:#fff;font-size:18px}
+.pg{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:3px;overflow:hidden;cursor:zoom-in}.pg img{width:100%;height:auto}
+.ctl{display:flex;align-items:center;gap:8px;margin-top:14px}.ctl button,#big button{font:inherit;font-size:15px;font-weight:700;min-width:44px;min-height:44px;padding:0 14px;border:2px solid #7e978a;border-radius:3px;background:none;color:#fff;cursor:pointer}.ctl button:hover{background:#375144}
+#count{margin:0 6px;font-variant-numeric:tabular-nums}#play{margin-left:auto}
+#big{width:min(1240px,96vw);max-width:none;max-height:94vh;padding:12px;border:0;border-radius:3px;background:#1a2620;color:#fff}#big::backdrop{background:#151e19d9}#big div{overflow:auto;margin-top:10px;max-height:78vh}#big img{width:100%;min-width:860px;max-width:none}#big form{display:flex;justify-content:space-between;align-items:center;gap:12px}
+@media(max-width:900px){#report{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="report">
+  <div>
+    <h2>See the report you will receive</h2>
+    <p class="lead">Made for your own flat, so you can decide with real numbers and dates in front of you.</p>
+    <ul class="has">
+      <li><strong>Estimated value</strong>What your flat could sell for today</li>
+      <li><strong>Nearby transactions</strong>What similar flats around you sold for</li>
+      <li><strong>Sell and buy timeline</strong>How to run your sale and purchase at the same time</li>
+    </ul>
+    <a class="btn" href="#contact">Request my report</a>
   </div>
+  <div role="region" aria-roledescription="carousel" aria-label="Sample report pages">
+    <ul id="track" tabindex="0" aria-label="Swipe to see each page">
+      <li><button type="button" class="pg" aria-label="Enlarge page 1: Estimated value"><img src="img/report-1.jpg" width="1600" height="900" alt="Sample report page 1: Estimated value"></button><p><strong>Estimated value</strong><br>What your flat could sell for today</p></li>
+      <li><button type="button" class="pg" aria-label="Enlarge page 2: Nearby transactions"><img src="img/report-2.jpg" width="1600" height="900" alt="Sample report page 2: Nearby transactions"></button><p><strong>Nearby transactions</strong><br>Lowest, average and highest recent sales near you</p></li>
+      <li><button type="button" class="pg" aria-label="Enlarge page 3: Price trend"><img src="img/report-3.jpg" width="1600" height="900" alt="Sample report page 3: Price trend"></button><p><strong>Price trend</strong><br>How prices have moved over time</p></li>
+      <li><button type="button" class="pg" aria-label="Enlarge page 4: Sell and buy timeline"><img src="img/report-4.jpg" width="1600" height="900" alt="Sample report page 4: Sell and buy timeline"></button><p><strong>Sell and buy timeline</strong><br>Your sale and purchase dates on one chart</p></li>
+      <li><button type="button" class="pg" aria-label="Enlarge page 5: HDB sale steps"><img src="img/report-5.jpg" width="1600" height="900" alt="Sample report page 5: HDB sale steps"></button><p><strong>HDB sale steps</strong><br>From option to keys handover</p></li>
+      <li><button type="button" class="pg" aria-label="Enlarge page 6: Condo purchase steps"><img src="img/report-6.jpg" width="1600" height="900" alt="Sample report page 6: Condo purchase steps"></button><p><strong>Condo purchase steps</strong><br>From option to keys collection</p></li>
+    </ul>
+    <div class="ctl"><button type="button" id="prev" aria-label="Previous page">&#8592;</button><button type="button" id="nxt" aria-label="Next page">&#8594;</button><span id="count">1 of 6</span><button type="button" id="play">Pause</button></div>
+    <p style="margin-top:12px;font-size:14px;color:#d3dcd8">Sample only. Figures, dates and trends will differ for your flat. Tap a page to enlarge it.</p>
+  </div>
+  <dialog id="big" aria-label="Enlarged report page"><form method="dialog"><strong id="bigt"></strong><button>Close</button></form><div tabindex="0"><img id="bigi" alt=""></div></dialog>
 </section>
 
-<section id="instagram-highlights">
-  <div class="section-label">Instagram</div>
-  <h2 class="section-title">Pinned on <span class="accent">Instagram</span></h2>
-  <p class="section-intro">A few highlights from my Instagram — follow <a href="https://www.instagram.com/yuna_sito555/" target="_blank" rel="noopener">@yuna_sito555</a> for more.</p>
-  <div class="instagram-grid">
-    <div class="ig-post-card card reveal">
-      <img src="images/ig-post-1.jpg" alt="Instagram post: Tengah Garden Residences">
-      <div class="ig-post-caption">
-        <p>Secured a 3 bedroom at Tengah Garden Residences for our client!! 🏡✨<br>
-        Glad that they managed to get their first choice unit especially with the project being oversubscribed x2 !!<br><br>
-        It wasn't the easiest journey with tight timelines and decisions to be made, but glad we worked through it together and stay firm to go for their preferred unit 💪<br><br>
-        Thank you for the trust throughout the whole process, truly appreciate it!<br><br>
-        Also big thanks to @sethngsr for the tag and guidance along the way 🙏<br>
-        More to come!! 🚀<br>
-        <span class="ig-hashtags">#tengahgardenresidences #newlaunch #3bedroom</span></p>
-        <a class="ig-post-link" href="https://www.instagram.com/p/DXo_VS7EeXa/" target="_blank" rel="noopener">View on Instagram →</a>
-      </div>
-    </div>
-    <div class="ig-post-card card reveal">
-      <img src="images/ig-post-2.jpg" alt="Instagram post: a month to remember">
-      <div class="ig-post-caption">
-        <p>A month to remember ✨<br><br>
-        Super thankful for our clients who decided to trust us with their very first new launch purchase!!<br><br>
-        Grateful to be part of such an important milestone !! MORE TO COME !! ❤️</p>
-        <a class="ig-post-link" href="https://www.instagram.com/p/DY175d_EV8N/" target="_blank" rel="noopener">View on Instagram →</a>
-      </div>
-    </div>
-    <div class="ig-post-card card reveal">
-      <img src="images/ig-post-3.jpg" alt="Instagram post: Northwest Service Week">
-      <div class="ig-post-caption">
-        <p>Northwest Service Week !!<br>
-        Grateful to be doing this together with my brothers and the PG volunteers!!<br>
-        Giving back to the community always reminds us how small actions can make a big difference.<br>
-        Definitely something we are happy to be part of again 🙌✨<br>
-        <span class="ig-hashtags">#ServiceWeek #GivingBack</span></p>
-        <a class="ig-post-link" href="https://www.instagram.com/p/DWPw-qdEySf/" target="_blank" rel="noopener">View on Instagram →</a>
-      </div>
-    </div>
+<style>
+#routes{background:var(--pale)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
+.three article{display:flex;flex-direction:column}
+.three img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px;margin-bottom:20px}
+.three q{quotes:none;font-weight:700;color:#86491f;margin:8px 0}
+.three p{color:var(--soft)}.three a{margin-top:auto;padding:14px 0 0;font-weight:700}
+@media(max-width:780px){.three{grid-template-columns:minmax(0,1fr);gap:44px}}
+</style>
+<section class="band" id="routes">
+  <h2>Where do you want to go next?</h2>
+  <p class="lead">Each route has its own rules, costs and timing. Start with the one closest to your plan.</p>
+  <div class="three">
+    <article>
+      <img src="img/route-condo.jpg" width="960" height="640" loading="lazy" alt="A condo pool with towers and greenery in Singapore">
+      <h3>Resale condo</h3><q>When is it safe to commit?</q>
+      <p>The home is ready, so your sale, your money and your purchase have to line up. Commit too early and you could be short of cash or face 20% ABSD.</p><a href="#contact">Plan my condo move</a>
+    </article>
+    <article>
+      <img src="img/route-launch.jpg" width="960" height="640" loading="lazy" alt="Scale model of a new launch condo in a sales gallery">
+      <h3>New launch condo</h3><q>What if my flat is not sold yet?</q>
+      <p>You may not have to miss the unit you like. There are ways to plan your timeline, such as a COH request or EOT. Message me to find out how.</p><a href="#contact">Plan my new launch timeline</a>
+    </article>
+    <article>
+      <img src="img/route-hdb.jpg" width="960" height="640" loading="lazy" alt="An HDB block with colourful end walls and trees">
+      <h3>Bigger HDB flat</h3><q>Can I use my sale proceeds?</q>
+      <p>For a resale flat, HDB's Enhanced Contra Facility lets you put your sale cash and refunded CPF towards the next flat when both deals run together.</p><a href="#contact">Plan my flat upgrade</a>
+    </article>
   </div>
+  <p class="note" style="margin-top:28px">Photos are for illustration only and are not units for sale.</p>
 </section>
 
-<section id="videos">
-  <div class="section-label">On TikTok</div>
-  <h2 class="section-title">Straight-Talking <span class="accent">Property Advice</span></h2>
-  <p class="section-intro">Quick, practical videos on buying, selling, and reading the Singapore market — tap any clip to watch on TikTok.</p>
-  <div class="videos-grid">
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-1-poster.jpg" preload="none" playsinline>
-        <source src="images/video-1.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-2-poster.jpg" preload="none" playsinline>
-        <source src="images/video-2.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-3-poster.jpg" preload="none" playsinline>
-        <source src="images/video-3.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-4-poster.jpg" preload="none" playsinline>
-        <source src="images/video-4.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-5-poster.jpg" preload="none" playsinline>
-        <source src="images/video-5.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-    <div class="video-card reveal">
-      <video class="video-el" poster="images/video-6-poster.jpg" preload="none" playsinline>
-        <source src="images/video-6.mp4" type="video/mp4">
-      </video>
-      <div class="video-overlay">
-        <button class="play-btn" type="button" aria-label="Play video"><svg><use href="#icon-play"/></svg></button>
-      </div>
-      <span class="tiktok-badge"><svg><use href="#icon-tiktok"/></svg></span>
-    </div>
-  </div>
-  <p class="intel-disclaimer">Follow <a href="https://www.tiktok.com/@javiersandyuna" target="_blank" rel="noopener">@javiersandyuna</a> on TikTok for more.</p>
+<style>
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps li{border-top:2px solid var(--deep);padding-top:16px}.steps p{color:var(--soft);margin-top:8px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <h2>How we plan your upgrade</h2>
+  <ol class="steps">
+    <li><h3>Get your report</h3><p>We go through your value, nearby sales and timeline together, so you know where you stand.</p></li>
+    <li><h3>Choose the route</h3><p>Condo, new launch or bigger flat, based on what your report shows.</p></li>
+    <li><h3>Sell your flat</h3><p>Pricing, marketing, viewings and negotiation, with your next move in mind.</p></li>
+    <li><h3>Buy and move</h3><p>Shortlisting, offer and paperwork, with the dates lined up.</p></li>
+  </ol>
 </section>
 
-<section id="services">
-  <div class="section-label">What I Offer</div>
-  <h2 class="section-title">Services Tailored to <span class="accent">You</span></h2>
-  <p class="section-intro">Whether you're purchasing your first home, upgrading, or building a property portfolio, I provide clear strategy at every step.</p>
-  <div class="services-grid">
-    <div class="service-card card reveal">
-      <div class="service-icon"><svg><use href="#icon-home"/></svg></div>
-      <h3>Buying</h3>
-      <p>Personalised property search, negotiation, and due diligence for a confident purchase.</p>
-    </div>
-    <div class="service-card card reveal">
-      <div class="service-icon"><svg><use href="#icon-tag"/></svg></div>
-      <h3>Selling</h3>
-      <p>Strategic pricing and premium marketing to achieve the best value for your property.</p>
-    </div>
-    <div class="service-card card reveal">
-      <div class="service-icon"><svg><use href="#icon-trending"/></svg></div>
-      <h3>Investment</h3>
-      <p>Data-driven advice on portfolio growth, rental yield, and long-term capital appreciation.</p>
-    </div>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:var(--stone)}
+.about img{width:100%;height:100%;max-height:640px;object-fit:cover;object-position:50% 30%}
+.about>div{padding:clamp(40px,6vw,80px) max(20px,calc((100vw - 1160px)/2)) clamp(40px,6vw,80px) clamp(24px,5vw,72px);align-self:center}
+.about p{margin-top:16px;max-width:58ch}.about blockquote{margin:28px 0 0;font-family:var(--serif);font-size:23px;line-height:1.4;font-weight:600}.about blockquote+p{margin-top:8px;font-size:15px}
+@media(max-width:640px){.about{grid-template-columns:minmax(0,1fr)}.about img{height:360px}.about>div{padding:36px 20px 44px}}
+.sg{background:var(--deep);color:#fff;overflow:hidden}.sg .lead{color:#d3dcd8}.sgh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.n{font-weight:700;font-size:18px;display:flex;align-items:center;gap:14px}.n b{font-family:var(--serif);font-weight:600;font-size:clamp(56px,8vw,96px);line-height:.9;letter-spacing:-.05em;color:var(--sand)}
+.map{position:relative;margin:28px auto 0;max-width:1100px}.map>svg{display:block;width:100%;height:auto;overflow:visible}
+.rip{fill:none;stroke:#8da398;stroke-width:1.5}.deep{fill:#16201b;transform:translateY(18px)}.land{fill:#476858;transform:translateY(7px)}.oth{fill:#8ea499;stroke:#758f82;stroke-width:1.5;stroke-linejoin:round}
+.tw{cursor:pointer}.sd{fill:#a88a60}.tp{fill:var(--sand);stroke:#ffffff;stroke-width:1.5;stroke-linejoin:round;transform:translateY(-7px);transition:transform .35s,fill .35s}.tw.now .tp{fill:#d58650;transform:translateY(-15px)}.tw.now .sd{fill:#8f4a1f}
+.pin{position:absolute;width:0;height:0;padding:0;border:0;background:none;display:flex;align-items:center;font-family:inherit;font-size:14px;font-weight:700;line-height:1;color:var(--ink);cursor:pointer;animation:drop .5s var(--d) both cubic-bezier(.3,1.5,.6,1)}
+@keyframes drop{from{opacity:0;transform:translateY(-34px)}}
+.pin svg{flex:none;width:26px;height:26px;margin:-13px;padding:4px;border-radius:50%;background:var(--deep);fill:#fff;position:relative;z-index:1}.pin span{flex:none;background:#fff;padding:6px 10px;border-radius:3px;white-space:nowrap;box-shadow:0 3px 0 #17221d66}
+.pin.r{gap:18px}.pin.l{flex-direction:row-reverse;gap:18px}.pin.b{flex-direction:column;gap:18px}.pin.t{flex-direction:column-reverse;gap:18px}.pin.now{z-index:3}.pin.now svg{background:#8f4a1f}.pin.now span{background:#8f4a1f;color:#fff}
+.chips{display:none;flex-wrap:wrap;gap:8px;margin-top:20px}.chips button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 14px;border:1px solid #7e978a;border-radius:3px;background:none;color:#fff;cursor:pointer}.chips .now{background:#d58650;border-color:#d58650;color:var(--ink)}
+.own{display:flex;align-items:center;justify-content:center;gap:16px 24px;flex-wrap:wrap;margin-top:26px;font-size:20px;font-weight:500}.own b{color:var(--sand)}.own .btn{background:var(--sand);color:var(--ink);font-size:16px}.own .btn:hover{background:#f6ecdc}.sg :focus-visible{outline-color:var(--sand)}
+@media(max-width:1080px){.chips{display:flex}.pin span{display:none}.pin.now span{display:block}.pin svg{width:18px;height:18px;margin:-9px;padding:3px}.pin.r,.pin.l,.pin.b,.pin.t{gap:13px}}
+@media(max-width:560px){.map{margin-inline:-12px}.own{justify-content:flex-start}.own .btn{width:100%}}
+</style>
+<section class="about" id="about">
+  <img src="img/yuna-seated.jpg" width="659" height="785" loading="lazy" alt="Yuna Sito seated on a wooden chair">
+  <div>
+    <h2>I plan your upgrade like an engineer</h2>
+    <p>Hi, I'm Yuna. Before property, I was a full-time Quality Engineer. The habit stayed: check the numbers, find the risks, then move.</p>
+    <p>Today I'm a property consultant with ERA Singapore, in Preeminent Group. For most families, upgrading is one of the biggest financial decisions they will make, so I'd rather give you an honest answer than a quick yes. Sometimes that answer is to wait.</p>
+    <p><a href="https://www.instagram.com/p/DY175d_EV8N/">Top 50 Achievers in Kenny Neo Advisory</a>, and Top 100 of 4,000+ agents in Preeminent Group.</p>
+    <blockquote>"Yuna made what felt like an overwhelming decision completely manageable. Her advice was honest, sharp, and always focused on what mattered most to us."</blockquote>
+    <p>A. Tan, homeowner</p>
   </div>
 </section>
-
-<section id="market-intel">
-  <div class="section-label">Market Intel</div>
-  <h2 class="section-title">Stay Ahead With <span class="accent">Real-Time Insight</span></h2>
-  <p class="section-intro">Explore indicative mortgage rates, run your own repayment estimates, and catch up on the latest movements in Singapore's property market.</p>
-
-  <div class="intel-tabs">
-    <a class="intel-tab active" data-tab="rates" href="#panel-rates">Interest Rates</a>
-    <a class="intel-tab" data-tab="calculator" href="#panel-calculator">Mortgage Calculator</a>
-    <a class="intel-tab" data-tab="updates" href="#panel-updates">Market Updates</a>
-    <a class="intel-tab" data-tab="live" href="#panel-live">Live Transactions</a>
+<section class="band sg" id="areas">
+  <div class="sgh"><div><h2>Where we have helped owners move</h2><p class="lead">Tap a town to light it up.</p></div><p class="n"><b>24</b> areas across Singapore</p></div>
+  <div class="map"><svg viewBox="0 0 1000 648" role="img" aria-label="Map of Singapore highlighting Woodlands, Marsiling, Sembawang, Yishun, Yew Tee, Choa Chu Kang, Tengah, Bukit Panjang, Cashew, Bukit Gombak, Bukit Batok, Jurong West, Boon Lay, Lakeside, Toh Guan, Jurong East, Ang Mo Kio, Caldecott, Braddell, Toa Payoh, Serangoon, Hougang, Fernvale, Tampines"><path class="rip" style="opacity:0.5" d="M39,504 39,495 33,488 32,480 44,443 60,427 57,403 93,308 89,298 90,290 95,284 103,281 124,242 134,234 140,220 148,210 145,199 150,186 151,175 160,164 167,160 176,134 187,122 224,108 248,86 279,73 307,74 323,86 333,82 371,88 371,78 377,71 385,70 392,72 440,41 462,33 490,32 500,38 511,37 577,66 590,77 613,106 615,113 657,138 682,134 690,137 755,197 760,211 764,214 785,216 806,196 824,191 858,197 873,207 887,234 894,240 928,255 957,274 967,292 966,306 960,313 946,315 937,308 926,334 938,336 944,345 947,367 937,381 888,384 867,394 844,387 825,391 816,382 803,383 696,412 649,428 632,437 619,452 610,456 592,472 590,479 584,486 570,488 561,495 550,496 527,509 491,500 478,492 456,493 442,484 427,505 413,508 393,494 390,481 381,479 334,451 331,439 339,422 306,413 275,416 266,421 258,419 252,412 244,417 213,417 198,423 175,439 165,437 154,427 155,435 149,449 140,457 140,487 143,510 154,525 154,547 167,554 172,575 165,585 125,600 52,583 37,573 33,565 32,515Z"/><path class="rip" style="opacity:0.3" d="M25,499 19,488 20,477 32,439 46,422 45,400 79,309 76,296 78,286 103,257 113,235 124,225 133,208 132,195 138,172 157,150 168,123 182,109 218,97 243,73 273,61 307,61 325,70 335,69 359,74 371,60 391,57 434,30 462,19 491,20 515,24 582,54 599,67 626,104 659,124 685,121 699,127 765,187 772,202 780,203 801,184 821,178 865,186 882,197 896,224 902,229 934,243 966,265 981,291 979,306 974,318 963,325 949,328 957,341 960,368 953,383 943,392 933,395 892,397 877,405 866,407 843,401 823,403 805,396 700,424 654,440 604,479 591,497 575,502 565,508 553,510 530,522 520,522 489,513 477,506 458,507 445,503 437,514 428,520 418,522 408,520 386,505 377,492 327,461 319,448 320,430 307,427 280,429 267,434 249,429 217,430 203,435 181,451 163,450 154,463 156,504 166,518 167,537 180,551 184,578 173,595 130,613 119,613 48,595 28,583 20,564 19,514Z"/><path class="rip" style="opacity:0.16" d="M9,499 5,486 6,474 19,433 31,417 31,396 64,309 62,296 64,281 70,270 92,248 101,228 112,216 118,204 125,167 145,141 158,113 175,97 210,84 233,63 267,48 280,45 309,47 329,55 352,58 368,46 388,43 427,17 460,6 493,6 519,11 589,42 609,57 637,95 662,109 686,108 705,114 779,184 797,170 822,164 871,173 892,188 910,217 941,231 978,257 994,289 991,317 982,330 970,337 974,366 971,380 962,394 950,404 935,409 896,411 870,421 843,415 823,418 805,410 704,437 650,458 638,472 616,487 608,500 596,510 533,535 517,536 468,520 451,520 441,529 426,535 406,534 377,516 366,502 317,472 308,458 304,442 268,448 246,443 221,443 189,463 170,466 168,469 169,498 179,513 181,530 191,542 198,565 199,577 194,592 177,609 133,627 115,626 43,609 18,593 10,580 7,569 5,513Z"/><path class="deep" d="M57,450 76,432 71,407 109,308 103,295 114,292 118,279 125,274 136,249 145,244 152,227 161,216 164,201 159,199 165,189 163,181 170,174 178,171 188,141 196,132 232,120 255,97 283,86 303,87 322,104 324,111 329,111 333,96 362,102 378,101 385,92 384,84 390,91 446,54 467,46 488,46 501,57 507,50 569,78 571,82 565,86 566,89 573,83 579,85 601,113 593,121 585,121 584,128 572,138 581,142 587,141 594,131 609,126 650,150 652,159 663,150 682,148 686,157 690,157 721,184 720,192 728,190 737,198 732,206 739,201 746,207 746,218 758,227 793,232 794,227 813,208 827,205 853,210 862,215 877,245 882,247 876,254 883,257 891,254 921,267 949,286 954,296 953,300 949,301 947,289 929,281 931,285 908,341 908,348 931,348 933,364 931,368 921,368 921,360 911,360 910,369 884,371 867,380 844,373 829,377 829,367 801,369 692,398 643,415 623,427 610,442 601,439 598,450 575,467 578,472 576,475 557,468 558,480 555,483 543,471 547,478 544,481 530,469 516,469 501,478 525,474 539,487 524,495 496,487 496,478 486,480 480,476 472,479 464,473 459,480 448,469 445,471 438,466 418,495 403,484 419,457 402,447 388,467 345,441 351,429 359,428 385,443 390,435 367,421 370,412 363,404 344,409 333,405 332,400 327,404 304,399 299,401 275,384 270,384 291,402 269,403 265,407 264,385 259,397 247,398 242,392 242,403 234,402 231,394 228,401 209,404 205,383 207,405 198,409 186,396 185,388 180,389 181,398 191,410 173,425 168,418 152,410 147,400 142,403 137,397 137,396 153,379 152,379 137,391 130,381 141,369 139,367 125,378 114,369 109,375 130,398 134,417 141,432 136,443 121,445 120,461 127,462 127,482 73,483 73,494 128,494 129,508 114,515 73,515 73,526 133,526 137,523 140,528 140,547 73,548 73,561 155,561 158,573 125,586 56,570 47,564 46,516 60,515 52,511 53,497 59,493 55,493 54,484 46,483Z"/><path class="land" d="M57,450 76,432 71,407 109,308 103,295 114,292 118,279 125,274 136,249 145,244 152,227 161,216 164,201 159,199 165,189 163,181 170,174 178,171 188,141 196,132 232,120 255,97 283,86 303,87 322,104 324,111 329,111 333,96 362,102 378,101 385,92 384,84 390,91 446,54 467,46 488,46 501,57 507,50 569,78 571,82 565,86 566,89 573,83 579,85 601,113 593,121 585,121 584,128 572,138 581,142 587,141 594,131 609,126 650,150 652,159 663,150 682,148 686,157 690,157 721,184 720,192 728,190 737,198 732,206 739,201 746,207 746,218 758,227 793,232 794,227 813,208 827,205 853,210 862,215 877,245 882,247 876,254 883,257 891,254 921,267 949,286 954,296 953,300 949,301 947,289 929,281 931,285 908,341 908,348 931,348 933,364 931,368 921,368 921,360 911,360 910,369 884,371 867,380 844,373 829,377 829,367 801,369 692,398 643,415 623,427 610,442 601,439 598,450 575,467 578,472 576,475 557,468 558,480 555,483 543,471 547,478 544,481 530,469 516,469 501,478 525,474 539,487 524,495 496,487 496,478 486,480 480,476 472,479 464,473 459,480 448,469 445,471 438,466 418,495 403,484 419,457 402,447 388,467 345,441 351,429 359,428 385,443 390,435 367,421 370,412 363,404 344,409 333,405 332,400 327,404 304,399 299,401 275,384 270,384 291,402 269,403 265,407 264,385 259,397 247,398 242,392 242,403 234,402 231,394 228,401 209,404 205,383 207,405 198,409 186,396 185,388 180,389 181,398 191,410 173,425 168,418 152,410 147,400 142,403 137,397 137,396 153,379 152,379 137,391 130,381 141,369 139,367 125,378 114,369 109,375 130,398 134,417 141,432 136,443 121,445 120,461 127,462 127,482 73,483 73,494 128,494 129,508 114,515 73,515 73,526 133,526 137,523 140,528 140,547 73,548 73,561 155,561 158,573 125,586 56,570 47,564 46,516 60,515 52,511 53,497 59,493 55,493 54,484 46,483Z"/><path class="oth" d="M551,270 567,285 574,310 535,307 525,313 525,304 511,290 498,292 487,287 492,274 505,271 508,260ZM485,412 518,416 536,457 556,464 557,480 544,469 544,480 530,467 515,468 499,476 500,482 524,475 537,487 524,494 499,483 497,486 497,476 490,476 490,479 486,479 490,476 480,474 472,478 473,473 480,474 476,470 464,471 460,478 451,471 447,466 454,457 455,429 468,416 481,418ZM444,301 458,315 470,314 488,326 476,355 459,369 454,385 438,379 435,372 431,379 422,368 418,369 419,377 405,373 389,361 399,346 376,332 375,319 381,312 373,304 388,299 403,314 423,308 424,298ZM454,160 479,200 488,205 486,234 506,238 505,271 492,274 487,287 498,292 511,290 525,304 522,315 497,316 488,326 470,314 458,315 414,282 398,228 391,173ZM826,207 861,216 875,246 881,248 875,257 890,255 932,275 894,368 869,378 844,371 829,375 831,361 820,354 831,329 802,315 789,291 797,288 801,276 821,254 811,247 818,237 806,219 811,210ZM905,347 930,349 930,367 922,367 922,358 909,358 909,367 894,368 929,282ZM935,277 950,289 952,296 952,299 948,288 930,279ZM371,397 361,404 351,384 341,380 350,353 345,315 399,346 389,356 392,375 385,413 380,416ZM659,380 635,382 634,387 622,391 606,382 606,359 591,343 636,330 648,322 668,343 670,373ZM523,314 533,341 578,337 564,357 545,368 541,378 522,364 477,352 491,319ZM766,231 793,234 806,219 818,237 811,247 821,254 801,276 796,289 789,291 773,268 698,235 685,223 705,198 727,191 736,199 731,208 740,203 746,221ZM694,232 722,244 719,280 708,299 689,313 683,308 671,319 654,318 652,302 642,299 647,289 660,282 678,241ZM650,162 642,162 645,170 629,184 628,191 568,193 562,188 576,172 581,148 604,128 631,140 629,146 632,141 649,151ZM707,300 736,325 757,329 787,370 697,396 693,385 676,389 667,365 667,341 648,322 651,317 671,319 683,308 689,313ZM247,396 233,384 241,393 241,401 233,399 232,384 230,398 209,402 203,378 234,369 235,343 286,335 283,371 263,371 259,396ZM629,191 665,201 692,230 677,243 666,234 636,234 616,218ZM590,218 569,212 567,201 557,200 564,191 591,191ZM228,124 236,143 243,146 240,155 254,168 275,164 281,171 300,170 324,147 329,176 338,182 326,211 328,221 292,253 257,266 223,305 197,321 191,336 176,342 154,331 143,320 143,310 116,290 138,250 142,246 145,249 154,228 160,224 168,189 165,182 186,165 189,141 197,133ZM580,413 583,422 576,424 575,438 558,465 536,457 535,453 541,451 540,440 547,442 551,438 547,430 554,428 548,421 565,399 561,394ZM615,434 609,440 599,439 582,413 610,409 605,418ZM522,364 550,389 549,393 544,390 541,401 519,390 521,381 514,385 504,381ZM520,380 519,390 530,397 534,394 538,401 527,403 510,391 497,395 496,390 507,383 514,385ZM599,439 597,448 586,456 570,446 576,424 577,429ZM544,398 557,408 549,421 536,412 535,401ZM289,88 303,89 310,96 308,97 307,98 321,105 319,116 327,114 332,139 301,170 281,171 275,164 253,168 240,155 243,146 236,143 228,124 256,99ZM500,121 505,135 497,166 454,160 391,173 390,149 413,139 439,147 473,102ZM670,373 676,389 693,385 696,396 642,414 617,432 605,418 610,409 625,409 622,391 634,387 635,382 659,380ZM172,345 200,338 200,343 235,343 234,369 203,378 205,404 198,407 187,395 186,386 178,387 179,399 189,410 173,424 153,409 147,398 143,402 139,397 155,379 151,370ZM678,149 685,160 689,158 720,187 717,193 714,186 705,184 709,194 697,203 685,223 658,197 628,191 647,174 658,155ZM418,377 422,368 431,379 435,372 438,379 456,386 459,399 466,400 471,407 483,407 481,418 468,416 455,428 454,457 446,469 437,464 419,493 405,485 421,456 401,444 389,466 346,440 352,431 359,429 385,445 392,434 368,420 373,412 364,402 371,397 380,416 385,413 392,375 390,361ZM117,291 143,310 143,320 154,331 176,342 151,370 156,375 140,389 132,381 143,370 139,364 126,376 114,367 107,375 129,399 139,432 134,442 119,443 118,463 125,463 125,481 72,481 72,495 127,495 128,508 114,514 72,514 72,528 139,528 139,547 72,547 72,562 153,562 157,571 124,585 55,568 48,559 48,517 62,517 62,511 54,511 54,497 61,497 61,492 56,492 56,482 48,482 48,478 59,448 77,433 78,425 72,414 73,407 111,306 104,296 115,296ZM579,338 593,344 606,359 606,382 623,392 625,409 579,413 572,401 578,397 561,372 550,386 541,378 546,367 564,357ZM563,85 583,127 569,139 577,143 561,135 517,87 548,68 561,75 570,80ZM599,111 593,120 585,119 573,105 568,87 576,85ZM333,98 371,102 384,110 396,214 353,216 351,186 329,176 324,147 332,139 332,131 327,114 319,116 320,110 331,113ZM499,399 511,402 515,416 482,412 483,407 471,407 466,400 459,399 454,385 459,370 477,352 522,364 507,375 506,385 496,390ZM531,423 552,434 547,442 540,440 541,451 535,454 521,429ZM512,392 527,403 536,403 533,417 520,416 511,402 497,398ZM563,375 578,397 572,401 561,394 565,399 557,408 545,400 543,392 549,392 546,383 550,386 558,374ZM520,416 529,419 536,412 554,428 547,430 532,423 522,427 512,409 517,408ZM586,456 573,467 575,473 571,468 565,471 556,466 570,446Z"/><g class="tw" data-i="0"><path class="sd" d="M389,93 432,65 444,79 450,76 456,92 473,106 439,147 413,139 390,149 385,129 406,127 415,121 407,109 410,103 402,96 398,106 384,111 376,104 386,93 385,85Z"/><path class="tp" d="M389,93 432,65 444,79 450,76 456,92 473,106 439,147 413,139 390,149 385,129 406,127 415,121 407,109 410,103 402,96 398,106 384,111 376,104 386,93 385,85Z"/></g><g class="tw" data-i="1"><path class="sd" d="M405,127 385,129 384,123 384,111 399,106 402,97 410,103 406,109 415,120Z"/><path class="tp" d="M405,127 385,129 384,123 384,111 399,106 402,97 410,103 406,109 415,120Z"/></g><g class="tw" data-i="2"><path class="sd" d="M485,47 495,52 488,59 496,55 495,64 499,58 496,67 506,52 520,60 517,70 526,60 548,68 517,87 525,99 500,121 459,94 450,76 444,79 432,65 455,51Z"/><path class="tp" d="M485,47 495,52 488,59 496,55 495,64 499,58 496,67 506,52 520,60 517,70 526,60 548,68 517,87 525,99 500,121 459,94 450,76 444,79 432,65 455,51Z"/></g><g class="tw" data-i="3"><path class="sd" d="M564,137 581,144 588,142 577,155 575,173 563,183 563,195 555,201 505,208 483,204 461,164 497,166 505,135 502,120 525,99Z"/><path class="tp" d="M564,137 581,144 588,142 577,155 575,173 563,183 563,195 555,201 505,208 483,204 461,164 497,166 505,135 502,120 525,99Z"/></g><g class="tw" data-i="4"><path class="sd" d="M339,182 351,186 350,201 331,200Z"/><path class="tp" d="M339,182 351,186 350,201 331,200Z"/></g><g class="tw" data-i="5"><path class="sd" d="M351,202 353,216 369,236 354,243 343,257 310,237 328,221 326,212 331,201Z"/><path class="tp" d="M351,202 353,216 369,236 354,243 343,257 310,237 328,221 326,212 331,201Z"/></g><g class="tw" data-i="6"><path class="sd" d="M320,304 298,288 272,282 255,267 290,254 310,237 322,248 336,252 343,257 319,283Z"/><path class="tp" d="M320,304 298,288 272,282 255,267 290,254 310,237 322,248 336,252 343,257 319,283Z"/></g><g class="tw" data-i="7"><path class="sd" d="M396,214 404,252 398,255 391,246 375,256 356,216ZM408,268 413,281 432,298 421,300 423,308 403,314 388,299 381,274 393,267Z"/><path class="tp" d="M396,214 404,252 398,255 391,246 375,256 356,216ZM408,268 413,281 432,298 421,300 423,308 403,314 388,299 381,274 393,267Z"/></g><g class="tw" data-i="8"><path class="sd" d="M398,255 404,253 407,265 382,269 376,257 391,247Z"/><path class="tp" d="M398,255 404,253 407,265 382,269 376,257 391,247Z"/></g><g class="tw" data-i="9"><path class="sd" d="M361,275 367,294 351,298 342,292 340,283 348,279 348,264 342,257 353,242 369,235 381,264 371,265 371,272Z"/><path class="tp" d="M361,275 367,294 351,298 342,292 340,283 348,279 348,264 342,257 353,242 369,235 381,264 371,265 371,272Z"/></g><g class="tw" data-i="10"><path class="sd" d="M381,265 388,299 373,304 381,312 375,319 378,333 319,305 319,283 342,258 347,264 348,279 339,287 351,299 367,294 361,276 372,272 372,266Z"/><path class="tp" d="M381,265 388,299 373,304 381,312 375,319 378,333 319,305 319,283 342,258 347,264 348,279 339,287 351,299 367,294 361,276 372,272 372,266Z"/></g><g class="tw" data-i="11"><path class="sd" d="M301,308 275,311 281,336 268,340 200,343 200,338 191,336 197,321 223,305 255,267 273,282 301,289Z"/><path class="tp" d="M301,308 275,311 281,336 268,340 200,343 200,338 191,336 197,321 223,305 255,267 273,282 301,289Z"/></g><g class="tw" data-i="12"><path class="sd" d="M252,328 235,328 232,318 253,303 262,317Z"/><path class="tp" d="M252,328 235,328 232,318 253,303 262,317Z"/></g><g class="tw" data-i="13"><path class="sd" d="M288,307 296,348 283,351 286,335 281,336 275,312Z"/><path class="tp" d="M288,307 296,348 283,351 286,335 281,336 275,312Z"/></g><g class="tw" data-i="14"><path class="sd" d="M345,315 345,340 326,323 336,310Z"/><path class="tp" d="M345,315 345,340 326,323 336,310Z"/></g><g class="tw" data-i="15"><path class="sd" d="M267,403 263,371 283,371 283,351 296,348 294,324 287,312 288,307 301,308 301,289 319,305 336,310 325,323 345,341 350,353 341,380 351,384 361,404 358,406 357,406 344,407 334,404 332,397 327,403 300,400 270,383 268,387 289,401Z"/><path class="tp" d="M267,403 263,371 283,371 283,351 296,348 294,324 287,312 288,307 301,308 301,289 319,305 336,310 325,323 345,341 350,353 341,380 351,384 361,404 358,406 357,406 344,407 334,404 332,397 327,403 300,400 270,383 268,387 289,401Z"/></g><g class="tw" data-i="16"><path class="sd" d="M567,201 575,257 567,285 548,269 508,261 505,237 486,234 488,205 505,208 537,201Z"/><path class="tp" d="M567,201 575,257 567,285 548,269 508,261 505,237 486,234 488,205 505,208 537,201Z"/></g><g class="tw" data-i="17"><path class="sd" d="M536,327 527,330 523,314 534,307Z"/><path class="tp" d="M536,327 527,330 523,314 534,307Z"/></g><g class="tw" data-i="18"><path class="sd" d="M538,308 549,316 538,327Z"/><path class="tp" d="M538,308 549,316 538,327Z"/></g><g class="tw" data-i="19"><path class="sd" d="M546,309 609,309 625,316 633,331 591,343 577,337 533,341 527,331 545,324 550,316Z"/><path class="tp" d="M546,309 609,309 625,316 633,331 591,343 577,337 533,341 527,331 545,324 550,316Z"/></g><g class="tw" data-i="20"><path class="sd" d="M607,292 625,316 608,309 574,310 567,287 575,258 569,212 600,220 607,226 608,253 601,272 610,289Z"/><path class="tp" d="M607,292 625,316 608,309 574,310 567,287 575,258 569,212 600,220 607,226 608,253 601,272 610,289Z"/></g><g class="tw" data-i="21"><path class="sd" d="M618,219 637,234 666,234 677,243 660,282 647,289 642,299 652,302 653,315 633,331 607,292 610,289 601,272 608,244 608,227 600,220 610,217 614,217Z"/><path class="tp" d="M618,219 637,234 666,234 677,243 660,282 647,289 642,299 652,302 653,315 633,331 607,292 610,289 601,272 608,244 608,227 600,220 610,217 614,217Z"/></g><g class="tw" data-i="22"><path class="sd" d="M616,218 591,218 592,191 629,191 624,204 617,207Z"/><path class="tp" d="M616,218 591,218 592,191 629,191 624,204 617,207Z"/></g><g class="tw" data-i="23"><path class="sd" d="M802,314 831,329 820,354 831,361 827,366 788,371 757,329 736,325 707,300 719,277 722,244 778,271Z"/><path class="tp" d="M802,314 831,329 820,354 831,361 827,366 788,371 757,329 736,325 707,300 719,277 722,244 778,271Z"/></g></svg><button type="button" class="pin r" data-i="0" style="left:42.2%;top:16.7%;--d:0ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Woodlands</span></button><button type="button" class="pin l" data-i="1" style="left:39.3%;top:18.2%;--d:70ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Marsiling</span></button><button type="button" class="pin r" data-i="2" style="left:48.8%;top:11.0%;--d:140ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Sembawang</span></button><button type="button" class="pin r" data-i="3" style="left:52.6%;top:23.9%;--d:210ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Yishun</span></button><button type="button" class="pin l" data-i="4" style="left:34.2%;top:28.5%;--d:280ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Yew Tee</span></button><button type="button" class="pin l" data-i="5" style="left:34.0%;top:34.1%;--d:350ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Choa Chu Kang</span></button><button type="button" class="pin l" data-i="6" style="left:30.3%;top:40.1%;--d:420ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Tengah</span></button><button type="button" class="pin r" data-i="7" style="left:37.2%;top:34.9%;--d:490ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Bukit Panjang</span></button><button type="button" class="pin r" data-i="8" style="left:37.8%;top:38.9%;--d:560ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Cashew</span></button><button type="button" class="pin r" data-i="9" style="left:35.1%;top:42.7%;--d:630ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Bukit Gombak</span></button><button type="button" class="pin r" data-i="10" style="left:34.5%;top:46.8%;--d:700ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Bukit Batok</span></button><button type="button" class="pin l" data-i="11" style="left:21.4%;top:50.8%;--d:770ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Jurong West</span></button><button type="button" class="pin l" data-i="12" style="left:24.9%;top:46.3%;--d:840ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Boon Lay</span></button><button type="button" class="pin b" data-i="13" style="left:28.6%;top:46.5%;--d:910ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Lakeside</span></button><button type="button" class="pin r" data-i="14" style="left:34.2%;top:50.5%;--d:980ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Toh Guan</span></button><button type="button" class="pin r" data-i="15" style="left:33.0%;top:54.9%;--d:1050ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Jurong East</span></button><button type="button" class="pin t" data-i="16" style="left:53.6%;top:35.0%;--d:1120ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Ang Mo Kio</span></button><button type="button" class="pin b" data-i="17" style="left:52.1%;top:48.5%;--d:1190ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Caldecott</span></button><button type="button" class="pin t" data-i="18" style="left:54.6%;top:47.2%;--d:1260ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Braddell</span></button><button type="button" class="pin r" data-i="19" style="left:56.9%;top:49.1%;--d:1330ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Toa Payoh</span></button><button type="button" class="pin r" data-i="20" style="left:60.3%;top:44.4%;--d:1400ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Serangoon</span></button><button type="button" class="pin r" data-i="21" style="left:63.4%;top:40.3%;--d:1470ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Hougang</span></button><button type="button" class="pin r" data-i="22" style="left:60.7%;top:30.1%;--d:1540ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Fernvale</span></button><button type="button" class="pin r" data-i="23" style="left:76.8%;top:46.6%;--d:1610ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.5H5V21h5v-6h4v6h5v-9.5h2.5z"/></svg><span>Tampines</span></button></div>
+  <div class="chips"><button type="button" data-i="0">Woodlands</button><button type="button" data-i="1">Marsiling</button><button type="button" data-i="2">Sembawang</button><button type="button" data-i="3">Yishun</button><button type="button" data-i="4">Yew Tee</button><button type="button" data-i="5">Choa Chu Kang</button><button type="button" data-i="6">Tengah</button><button type="button" data-i="7">Bukit Panjang</button><button type="button" data-i="8">Cashew</button><button type="button" data-i="9">Bukit Gombak</button><button type="button" data-i="10">Bukit Batok</button><button type="button" data-i="11">Jurong West</button><button type="button" data-i="12">Boon Lay</button><button type="button" data-i="13">Lakeside</button><button type="button" data-i="14">Toh Guan</button><button type="button" data-i="15">Jurong East</button><button type="button" data-i="16">Ang Mo Kio</button><button type="button" data-i="17">Caldecott</button><button type="button" data-i="18">Braddell</button><button type="button" data-i="19">Toa Payoh</button><button type="button" data-i="20">Serangoon</button><button type="button" data-i="21">Hougang</button><button type="button" data-i="22">Fernvale</button><button type="button" data-i="23">Tampines</button></div>
+  <p class="own"><span>Own a flat in <b id="tname">Woodlands</b>? See what it could sell for.</span><a class="btn" id="tgo" href="#contact">Get my report</a></p>
+</section>
+<style>
+#faq{background:var(--pale)}
+#faq>div{margin-top:28px;border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 0}details p{padding:0 0 20px;max-width:75ch;color:var(--soft)}
+</style>
+<section class="band" id="faq">
+  <h2>Questions upgraders ask</h2>
+  <div>
+    <details open><summary>When can I sell my flat?</summary><p>After your Minimum Occupation Period (MOP). That is 5 years for most flats and 10 years for Plus and Prime flats. Check the exact date on My HDBPage before you make plans.</p></details>
+    <details open><summary>I'm single. Can I get the ABSD refund if I buy a condo first?</summary><p>Usually not. The main refund is for married couples who buy jointly and meet the <a href="https://www.iras.gov.sg/taxes/stamp-duty/for-property/appeals-refunds-reliefs-and-remissions/common-stamp-duty-remissions-and-reliefs-for-property/remission-of-absd-for-a-married-couple">conditions set by IRAS</a>. There is a separate concession for some single Singapore Citizen seniors, so check IRAS if that may be you. Most singles plan to sell first.</p></details>
+    <details><summary>Can I buy an HDB flat before selling my private property?</summary><p>Yes, if it is a resale flat. Your HDB Flat Eligibility (HFE) letter must be done first. The 15-month wait was removed on <a href="https://www.hdb.gov.sg/hdb-pulse/news/2026/removal-of-the-15-month-wait-out-period-for-private-residential-property-owners">28 July 2026</a>. You must complete the sale of your private property within 6 months of completing the flat purchase. A 30-month wait after selling still applies to new flats, resale Plus and Prime flats, and if you take an HDB loan or most housing grants.</p></details>
+    <details><summary>What is the Enhanced Contra Facility?</summary><p>It lets you use the cash and refunded CPF from your flat sale to pay for another resale flat at the same time. The buyers of your flat and the sellers of your next one cannot use the facility for their own purchases, so check this early.</p></details>
+    <details><summary>Do I have to pay a resale levy?</summary><p>Not if your next home is a resale flat or a private property. The levy is for buying a second subsidised flat, such as a BTO, after having had a housing subsidy.</p></details>
   </div>
-
-  <div class="intel-panel reveal" id="panel-rates">
-    <h3 class="intel-panel-title">Current <span class="accent">Interest Rates</span></h3>
-    <div class="rates-grid">
-      <div class="rate-card card">
-        <div class="rate-type">SORA Floating</div>
-        <div class="rate-value">3.15%</div>
-        <div class="rate-note">1M SORA + spread, private property</div>
-      </div>
-      <div class="rate-card card">
-        <div class="rate-type">2-Yr Fixed</div>
-        <div class="rate-value">3.35%</div>
-        <div class="rate-note">Bank fixed-rate package</div>
-      </div>
-      <div class="rate-card card">
-        <div class="rate-type">HDB Loan</div>
-        <div class="rate-value">2.60%</div>
-        <div class="rate-note">CPF concessionary rate</div>
-      </div>
-      <div class="rate-card card">
-        <div class="rate-type">Board Rate</div>
-        <div class="rate-value">4.00%</div>
-        <div class="rate-note">Bank internal board-pegged</div>
-      </div>
-    </div>
-    <p class="intel-disclaimer">Rates shown are indicative as of <span id="ratesDate"></span> and vary by bank, loan package and applicant profile. <a href="#contact">Contact me</a> for current, personalised offers.</p>
-  </div>
-
-  <div class="intel-panel reveal" id="panel-calculator">
-    <h3 class="intel-panel-title">Mortgage <span class="accent">Calculator</span></h3>
-    <div class="calculator-wrap card">
-      <div class="calc-inputs">
-        <div class="calc-field">
-          <div class="calc-field-head">
-            <label for="calcPrice">Property Price</label>
-            <span class="calc-val" id="calcPriceVal">S$1,200,000</span>
-          </div>
-          <input type="range" id="calcPrice" min="200000" max="5000000" step="10000" value="1200000">
-        </div>
-        <div class="calc-field">
-          <div class="calc-field-head">
-            <label for="calcDown">Down Payment</label>
-            <span class="calc-val" id="calcDownVal">25%</span>
-          </div>
-          <input type="range" id="calcDown" min="5" max="75" step="1" value="25">
-        </div>
-        <div class="calc-field">
-          <div class="calc-field-head">
-            <label for="calcRate">Interest Rate</label>
-            <span class="calc-val" id="calcRateVal">3.50%</span>
-          </div>
-          <input type="range" id="calcRate" min="1" max="6" step="0.05" value="3.5">
-        </div>
-        <div class="calc-field">
-          <div class="calc-field-head">
-            <label for="calcTenure">Loan Tenure</label>
-            <span class="calc-val" id="calcTenureVal">25 yrs</span>
-          </div>
-          <input type="range" id="calcTenure" min="5" max="35" step="1" value="25">
-        </div>
-      </div>
-      <div class="calc-results">
-        <div class="result-item primary">
-          <div class="result-label">Monthly Instalment</div>
-          <div class="result-value" id="resMonthly">S$0</div>
-        </div>
-        <div class="result-item">
-          <div class="result-label">Loan Amount</div>
-          <div class="result-value" id="resLoan">S$0</div>
-        </div>
-        <div class="result-item">
-          <div class="result-label">Total Interest</div>
-          <div class="result-value" id="resInterest">S$0</div>
-        </div>
-        <div class="result-item">
-          <div class="result-label">Total Repayment</div>
-          <div class="result-value" id="resTotal">S$0</div>
-        </div>
-      </div>
-    </div>
-    <p class="intel-disclaimer">This calculator provides an estimate only and excludes fees, stamp duties and TDSR/MSR limits. <a href="#contact">Speak with me</a> for a full affordability assessment.</p>
-  </div>
-
-  <div class="intel-panel reveal" id="panel-updates">
-    <h3 class="intel-panel-title">Latest <span class="accent">Market Updates</span></h3>
-    <div class="market-news-grid">
-      <div class="news-card card reveal">
-        <div class="news-date">July 2026</div>
-        <h3>Private Home Prices Edge Up as New Launches Draw Strong Demand</h3>
-        <p>Recent quarter data shows continued resilience in the core central region, with buyers favouring well-located, smaller-format units.</p>
-      </div>
-      <div class="news-card card reveal">
-        <div class="news-date">June 2026</div>
-        <h3>SORA Rates Stabilise, Offering Clarity for Refinancing</h3>
-        <p>With short-term rates holding steady, homeowners are revisiting fixed vs. floating packages ahead of their lock-in expiry.</p>
-      </div>
-      <div class="news-card card reveal">
-        <div class="news-date">June 2026</div>
-        <h3>HDB Resale Volumes Rise in Mature Estates</h3>
-        <p>Demand remains firm for resale flats near MRT lines and established amenities, keeping million-dollar transactions in the headlines.</p>
-      </div>
-    </div>
-    <p class="intel-disclaimer">Summaries are for general awareness only — <a href="#contact">reach out</a> for a tailored read on how current trends affect your property plans.</p>
-  </div>
-
-  <div class="intel-panel reveal" id="panel-live">
-    <h3 class="intel-panel-title">Live <span class="accent">Transactions</span></h3>
-    <div class="txn-controls">
-      <div class="txn-search-wrap">
-        <svg><use href="#icon-search"/></svg>
-        <input type="text" id="txnSearch" placeholder="Search by project name…" autocomplete="off">
-      </div>
-    </div>
-    <div class="txn-table-wrap card">
-      <table>
-        <thead>
-          <tr>
-            <th>Project</th>
-            <th>District</th>
-            <th>Price</th>
-            <th>Floor Area</th>
-            <th>PSF</th>
-            <th>Sale Date</th>
-          </tr>
-        </thead>
-        <tbody id="txnBody"></tbody>
-      </table>
-      <div class="txn-status" id="txnStatus">Loading latest transactions…</div>
-    </div>
-    <p class="txn-meta" id="txnMeta"></p>
-    <p class="intel-disclaimer">Transaction data is sourced from URA's REALIS Property Market Information API. <a href="#contact">Contact me</a> for a detailed read on any of these deals.</p>
-  </div>
+  <p class="note" style="margin-top:20px">Official rules: <a href="https://www.hdb.gov.sg/residential/buying-a-flat/conditions-after-buying?anchor=mop">HDB conditions after buying</a> and <a href="https://www.hdb.gov.sg/cs/infoweb/residential/buying-a-flat/buying-procedure-for-resale-flats/resale-application/request-for-enhanced-contra-facility">Enhanced Contra Facility</a>.</p>
 </section>
 
-<section class="testimonial" id="testimonial">
-  <div class="testimonial-card card reveal">
-    <div class="quote-mark">"</div>
-    <blockquote>
-      Yuna made what felt like an overwhelming decision completely manageable. Her advice was honest, sharp, and always focused on what mattered most to us.
-      <cite>— A. Tan, Homeowner</cite>
-    </blockquote>
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px)}
+.contact dl{margin:28px 0 0}.contact dt{font-size:14px;color:var(--soft)}.contact dd{margin:0 0 16px;font-weight:700;overflow-wrap:anywhere}
+textarea{min-height:104px;resize:vertical}
+footer{background:var(--deep);color:#d3dcd8;font-size:14px;padding:40px max(20px,calc((100% - 1160px)/2)) 40px}
+footer p{margin-bottom:12px;max-width:95ch}footer strong{color:#fff;font-size:16px}
+footer mark{background:var(--sand);color:var(--ink);padding:2px 8px;border-radius:4px;font-weight:700}
+.bar{display:none}
+@media(max-width:700px){.contact{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:104px}.bar{display:block;position:fixed;inset:auto 0 0;z-index:6;background:#fff;border-top:1px solid var(--line);padding:10px 20px}.bar a{width:100%}}
+</style>
+<section class="band contact" id="contact">
+  <div>
+    <h2>Request your upgrade report</h2>
+    <p class="lead">Tell me about your flat. I'll reply on WhatsApp to confirm the details I need for your report.</p>
+    <dl><dt>WhatsApp or call</dt><dd><a href="tel:+6596942445">+65 9694 2445</a></dd><dt>Email</dt><dd><a href="mailto:yuyanyysito@gmail.com">yuyanyysito@gmail.com</a></dd><dt>Follow</dt><dd><a href="https://www.instagram.com/yuna_sito555/">Instagram @yuna_sito555</a><br><a href="https://www.tiktok.com/@javiersandyuna">TikTok @javiersandyuna</a></dd></dl>
   </div>
+  <form class="f" id="ask" onsubmit="return false">
+    <label class="w" for="name">Your name<input id="name" autocomplete="name"></label>
+    <label for="flat">Your flat now<select id="flat"><option value="">Choose one</option><option>2-room</option><option>3-room</option><option>4-room</option><option>5-room</option><option>Executive</option><option>Other</option></select></label>
+    <label for="town">Town<input id="town" placeholder="e.g. Punggol"></label>
+    <label class="w" for="block">Block and street (optional)<input id="block" placeholder="Helps me look at sales near you"></label>
+    <label for="mop">MOP status<select id="mop"><option value="">Choose one</option><option>Already reached</option><option>Within 12 months</option><option>More than a year away</option><option>Not sure</option></select></label>
+    <label for="goal">Next home<select id="goal"><option value="">Choose one</option><option>Resale condo</option><option>New launch condo</option><option>Bigger HDB flat</option><option>Not sure yet</option></select></label>
+    <label class="w" for="msg">Anything else?<textarea id="msg"></textarea></label>
+    <a class="btn w" id="send" href="https://wa.me/6596942445">Request my report on WhatsApp</a>
+    <small class="w">Nothing is sent or stored by this page. You send the message yourself in WhatsApp.</small>
+  </form>
 </section>
-
-<section id="contact">
-  <div class="section-label">Get In Touch</div>
-  <h2 class="section-title">Let's Find Your <span class="accent">Next Move</span></h2>
-  <p class="section-intro">Reach out for a no-obligation consultation about your property goals.</p>
-
-  <div class="contact-wrap">
-    <div class="contact-form-card card reveal">
-      <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="contact">
-        <p class="hp-field"><label>Leave this field blank: <input name="bot-field"></label></p>
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" placeholder="Tell me about your property goals..." required></textarea>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-        <div class="form-msg" id="formMsg"></div>
-      </form>
-    </div>
-
-    <div class="contact-info card reveal">
-      <div class="contact-info-item">
-        <span class="icon-wrap"><svg><use href="#icon-mail"/></svg></span>
-        <div>
-          <div class="label">Email</div>
-          <a class="value" href="mailto:yuyanyysito@gmail.com">yuyanyysito@gmail.com</a>
-        </div>
-      </div>
-      <div class="contact-info-item">
-        <span class="icon-wrap"><svg><use href="#icon-phone"/></svg></span>
-        <div>
-          <div class="label">Phone</div>
-          <a class="value" href="tel:+6596942445">+65 9694 2445</a>
-        </div>
-      </div>
-      <div class="contact-info-item">
-        <span class="icon-wrap"><svg><use href="#icon-pin"/></svg></span>
-        <div>
-          <div class="label">Location</div>
-          <div class="value">Singapore</div>
-        </div>
-      </div>
-    </div>
+</main>
+<style>
+#new-launches{min-height:70vh}
+.tools{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end;margin:32px 0 10px}.tools label{flex:1 1 200px;max-width:320px}
+.seg{display:flex;border:1px solid var(--deep);border-radius:3px;overflow:hidden}.seg button{font:inherit;font-size:15px;font-weight:700;min-height:48px;padding:0 18px;border:0;background:none;color:var(--ink);cursor:pointer}.seg button+button{border-left:1px solid var(--deep)}.seg [aria-pressed=true]{background:var(--deep);color:#fff}
+#homes{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#homes li{background:var(--pale);border-radius:3px;padding:24px;display:flex;flex-direction:column}#homes li.up{background:none;border:1px solid #a99d8e}
+.first{margin-top:10px}.first a{font-weight:700;color:var(--ink)}.tools [hidden]{display:none}.line{font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:0 22px;border:1px solid var(--deep);border-radius:3px;background:none;color:var(--ink);cursor:pointer}.line:hover{background:var(--pale)}.more{margin-top:28px;text-align:center}@media(max-width:620px){.line,.tools .btn{width:100%}}
+#homes figure{position:relative;margin:-24px -24px 20px}#homes img{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:cover;border-radius:2px 2px 0 0}#homes figcaption{position:absolute;left:0;bottom:0;background:#14201bd9;color:#fff;font-size:13px;padding:3px 10px}#homes h2{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.15;margin:8px 0 6px}#homes .a{color:var(--soft)}#homes .k{font-size:14px;font-weight:700;color:#86491f}
+#homes dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:18px 0 20px;padding-top:16px;border-top:1px solid var(--line)}#homes dt{font-size:14px;color:var(--soft)}#homes dd{margin:0;font-weight:700}#homes .w{grid-column:1/-1}
+#homes .btn{margin-top:auto}#homes .ask{display:flex;align-items:center;justify-content:center;min-height:44px;margin-bottom:-12px;font-weight:700;color:var(--ink)}
+.also{margin-top:48px;background:var(--deep);color:#fff;border-radius:3px;padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}.also p{color:#cfdad5;margin-top:8px}.also h3{font-family:var(--serif);font-weight:600;font-size:28px}.also .btn{background:var(--sand);color:var(--ink)}
+@media(max-width:960px){#homes{grid-template-columns:1fr 1fr}}@media(max-width:620px){#homes{grid-template-columns:minmax(0,1fr)}.seg{width:100%}.seg button{flex:1;padding:0 8px}.tools label{max-width:none}}
+</style>
+<section class="band" id="new-launches" hidden>
+  <h1 id="nlh">New launches</h1>
+  <p class="lead" id="nll"></p>
+  <p class="first">Not sure what you can afford after selling? <a href="#contact">Get your report first</a></p>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Stage"><button type="button" data-t="" aria-pressed="true">On sale now</button><button type="button" data-t="1" aria-pressed="false">Coming up</button></div>
+    <label for="area" id="arl" hidden>Region<select id="area"><option value="">All regions</option><option value="North">North and north-east</option><option>East</option><option>West</option><option>Central</option></select></label>
+    <a class="btn" href="https://wa.me/6596942445?text=Hi%20Yuna%2C%20I%27d%20like%20to%20book%20a%20showflat%20appointment.%20Project%3A%20%0APreferred%20day%20and%20time%3A%20">Book showflat appointment</a>
   </div>
+  <p id="found" aria-live="polite" style="font-weight:700;margin-top:28px"></p>
+  <ul id="homes"></ul>
+  <p class="more"><button type="button" class="line" id="all"></button></p>
+  <p class="note" style="margin-top:24px;max-width:85ch">Newest update first, as at 29 December 2026. Unit counts, dates and availability can change, and buyers should confirm them against the developer's documents. Executive condos have their own HDB eligibility rules, including an income ceiling.</p>
+  <div class="also"><div><h3>Selling your flat to buy one of these?</h3><p>See what your flat could sell for, and how the two timelines fit together.</p></div><a class="btn" href="#contact">Get my flat's report</a></div>
 </section>
-
 <footer>
-  <span class="logo"><span class="dot"></span>Yuna Sito</span>
-  <span>&copy; 2026 Yuna Sito Realty. All rights reserved.</span>
+  <p><strong>Yuna Sito</strong><br>CEA registration no. R071262D<br>ERA Realty Network Pte Ltd, licence no. L3002382K<br>+65 9694 2445</p>
+  <p>General information, not financial, tax or legal advice. Property rules and rates change. Content checked December 2026; please confirm with HDB, IRAS, CPF Board and your bank before you commit.</p>
+  <p style="margin:0">© 2026 Yuna Sito</p>
 </footer>
-
-<a class="whatsapp-float" href="https://wa.me/6596942445" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-    <path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-7.94 7.94c0 1.4.37 2.76 1.07 3.96L4 20l4.2-1.1a7.9 7.9 0 0 0 3.85 1h.01a7.94 7.94 0 0 0 7.94-7.93c0-2.12-.83-4.11-2.4-5.65zm-5.55 12.2h-.01a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.66.67-2.44-.16-.25a6.58 6.58 0 0 1-1.01-3.5 6.6 6.6 0 0 1 6.6-6.6 6.55 6.55 0 0 1 4.67 1.94 6.55 6.55 0 0 1 1.93 4.67 6.6 6.6 0 0 1-6.59 6.58zm3.6-4.93c-.2-.1-1.17-.58-1.35-.64-.18-.07-.32-.1-.45.1-.13.2-.5.64-.62.77-.11.13-.23.15-.43.05-.2-.1-.83-.3-1.58-.97a5.9 5.9 0 0 1-1.1-1.37c-.11-.2 0-.3.09-.4.1-.1.2-.23.3-.35.1-.11.13-.2.2-.33.06-.13.03-.25-.02-.35-.05-.1-.45-1.08-.62-1.48-.16-.39-.33-.34-.45-.34l-.38-.01c-.13 0-.35.05-.53.25s-.7.68-.7 1.65.72 1.92.82 2.05c.1.13 1.4 2.14 3.4 3 .48.2.85.33 1.14.42.48.15.92.13 1.26.08.39-.06 1.17-.48 1.34-.94.16-.46.16-.86.11-.94-.05-.08-.18-.13-.38-.23z"/>
-  </svg>
-</a>
-
-<a class="instagram-float" href="https://www.instagram.com/yuna_sito555/" target="_blank" rel="noopener" aria-label="Follow on Instagram">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-    <path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.66.66 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.66-.66 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0z"/>
-    <path d="M12 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4z"/>
-    <circle cx="18.41" cy="5.59" r="1.44"/>
-  </svg>
-</a>
+<div class="bar"><a class="btn" href="https://wa.me/6596942445?text=Hi%20Yuna%2C%20I%27d%20like%20an%20upgrade%20report%20for%20my%20HDB%20flat.">Get my upgrade report</a></div>
 
 <script>
-  // Header scroll state
-  const header = document.getElementById('siteHeader');
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 40);
-  });
+{
+const $=i=>document.getElementById(i), num=i=>Math.max(0,parseFloat($(i).value.replace(/[^\d.]/g,''))||0);
+const S=n=>(n<0?'-':'')+'S$'+Math.round(Math.abs(n)).toLocaleString('en-SG');
+const money=['sale','owed','cpfh','cpfw'];
+const calc=()=>{
+  const net=num('sale')-num('owed'), h=num('cpfh'), w=num('cpfw'), cash=net-h-w;
+  $('cash').textContent=S(Math.max(0,cash));
+  $('rows').innerHTML=[['Expected sale price',S(num('sale'))],['Less outstanding loan',S(-num('owed'))],["Less husband's CPF refund",S(-h)],["Less wife's CPF refund",S(-w)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  $('verdict').textContent=net<0?'At this price, the sale would not cover your loan. Speak to me and your bank before you list.':
+    cash<0?'At this price, there is no cash left after your loan, and the sale does not cover the full CPF refund. Speak to me before you list.':
+    h+w>0?`Another ${S(h+w)} goes back to your CPF accounts. How much you can use for your next home depends on age. For an owner aged 55 or above, it first tops up their Retirement Account, if needed. Only the balance goes to their Ordinary Account.`:'This is what is left after your loan is paid.';
+};
+$('calc').addEventListener('input',calc);
+money.forEach(i=>$(i).addEventListener('change',()=>{$(i).value=num(i).toLocaleString('en-SG');calc()}));
+const ask=()=>{const v=i=>$(i).value.trim(), L=["Hi Yuna, I'd like an upgrade report for my HDB flat."];
+  [['Name','name'],['Flat','flat'],['Town','town'],['Block','block'],['MOP','mop'],['Next home','goal'],['Note','msg']].forEach(([a,i])=>v(i)&&L.push(a+': '+v(i)));
+  $('send').href='https://wa.me/6596942445?text='+encodeURIComponent(L.join('\n'))};
+$('ask').addEventListener('input',ask);$('ask').addEventListener('change',ask);
+calc();ask();
 
-  // Mobile nav toggle
-  const navToggle = document.getElementById('navToggle');
-  const navMenu = document.getElementById('navMenu');
-  navToggle.addEventListener('click', () => {
-    navMenu.classList.toggle('open');
-    navToggle.classList.toggle('active');
-  });
-  navMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => navMenu.classList.remove('open'));
-  });
+const track=$('track'), N=track.children.length, still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let at=0, on=!still, seen=false;
+const step=()=>track.children[1].offsetLeft-track.children[0].offsetLeft;
+const show=()=>{$('count').textContent=(at+1)+' of '+N;$('play').textContent=on?'Pause':'Play'};
+const go=k=>{at=(k+N)%N;track.scrollTo({left:at*step(),behavior:still?'auto':'smooth'});show()};
+const stop=()=>{on=false;show()};
+track.addEventListener('scroll',()=>{at=Math.min(N-1,Math.round(track.scrollLeft/step()));show()},{passive:true});
+for(const e of ['pointerdown','touchstart','wheel'])track.addEventListener(e,stop,{passive:true});
+track.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();stop();go(at+d)}});
+$('prev').addEventListener('click',()=>{stop();go(at-1)});$('nxt').addEventListener('click',()=>{stop();go(at+1)});
+$('play').addEventListener('click',()=>{on=!on;show();if(on)go(at+1)});
+const eye=new IntersectionObserver(x=>{seen=x[0].isIntersecting},{threshold:.5});eye.observe(track);
+setInterval(()=>{if(on&&seen&&!document.hidden&&!track.contains(document.activeElement))go(at+1)},4000);
+const back=new ResizeObserver(()=>track.scrollTo({left:at*step()}));back.observe(track);
+track.addEventListener('click',e=>{const b=e.target.closest('.pg');if(!b)return;stop();const m=b.querySelector('img');$('bigi').src=m.src;$('bigi').alt=m.alt;$('bigt').textContent=m.alt;$('big').showModal()});
+show();
 
-  // Reveal on scroll
-  const revealEls = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => observer.observe(el));
+const sg=$('areas'), tn=[...sg.querySelectorAll('.pin span')].map(e=>e.textContent);
+let town=0, tour=!still, inview=false, hops=0;
+const light=k=>{town=k;sg.querySelectorAll('[data-i]').forEach(e=>e.classList.toggle('now',+e.dataset.i===k));$('tname').textContent=tn[k]};
+sg.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t){tour=false;light(+t.dataset.i)}});
+$('tgo').addEventListener('click',()=>{tour=false;$('town').value=tn[town];$('town').dispatchEvent(new Event('input',{bubbles:true}))});
+const eye2=new IntersectionObserver(x=>{inview=x[0].isIntersecting},{threshold:.35});eye2.observe(sg);
+setInterval(()=>{if(tour&&inview&&!document.hidden){light((town+1)%tn.length);if(++hops>=tn.length)tour=false}},2200);
+light(0);
 
-  // Market Intel: sticky sub-nav offsets + scrollspy (section stays scrollable,
-  // clicking a header just jumps to that part of the page)
-  const intelTabs = document.querySelectorAll('.intel-tab');
-  const intelPanels = document.querySelectorAll('.intel-panel');
+// New launches, newest update first. Each line: 0 = on sale or 1 = coming up, name, road, region, district, tenure, homes, nearest station, status or target date, then an optional photo name (img/launch/NAME.jpg, 800 x 400).
+// Move a project from 1 to 0 only once it is approved for sale. Delete a line to take a project down.
+const homes=[
+[0, "The Sen", "De Souza Avenue", "West", 21, "99-year", "347", "", "", "the-sen"],
+[0, "Amberwood at Holland", "Holland Link", "Central", 10, "99-year", "212", "King Albert Park", "", "amberwood"],
+[0, "Lucerne Grand", "Lakeside Drive", "West", 22, "99-year", "570", "Lakeside", ""],
+[0, "Sora", "Yuan Ching Road", "West", 22, "99-year", "440", "", ""],
+[0, "Narra Residences", "Dairy Farm Walk", "West", 23, "99-year", "540", "Hillview", "", "narra"],
+[0, "The Myst", "Upper Bukit Timah Road", "West", 23, "99-year", "408", "Cashew", "Last few units"],
+[0, "The Hillshore", "Pasir Panjang Road", "West", 5, "Freehold", "59", "Haw Par Villa", ""],
+[0, "Coastal Cabana EC", "Jalan Loyang Besar, Pasir Ris", "East", 17, "99-year", "748", "Pasir Ris", "", "coastal-cabana"],
+[0, "ELTA", "Clementi Avenue 1", "West", 5, "99-year", "501", "Clementi", "", "elta"],
+[0, "Promenade Peak", "Zion Road", "Central", 3, "99-year", "596", "Great World", ""],
+[0, "Lentor Gardens Residences", "Lentor", "North", 26, "99-year", "499", "Lentor", ""],
+[0, "Hudson Place Residences", "Media Circle", "West", 5, "99-year", "327", "one-north", ""],
+[0, "The Collective at One Sophia", "Sophia Road", "Central", 9, "99-year", "367", "Dhoby Ghaut", ""],
+[0, "River Modern", "River Valley Green", "Central", 9, "99-year", "455", "Great World", ""],
+[0, "Penrith", "Margaret Drive", "Central", 3, "99-year", "462", "Queenstown", "Last few units"],
+[0, "Aurea", "Beach Road", "Central", 7, "99-year", "188", "", ""],
+[0, "Vela Bay", "Bayshore Road", "East", 16, "99-year", "515", "Bayshore", ""],
+[0, "Thomson Reserve", "Bright Hill Drive", "Central", 20, "99-year", "1,268", "Upper Thomson", ""],
+[0, "Grand Dunman", "Dunman Road", "East", 15, "99-year", "1,008", "Dakota", ""],
+[1, "Bedok Rise Residences", "Bedok Rise", "East", 16, "99-year", "374", "Tanah Merah", "Preview 20 February 2027"],
+[1, "Chencharu Central Residences", "Chencharu Close, Yishun", "North", 27, "99-year", "875", "Khatib", "Preview 16 January 2027", "chencharu"],
+[1, "Wynwood Grand EC", "Woodlands Drive 17", "North", 25, "99-year", "430", "Woodlands South", "Applications close 8 January, booking 16 January 2027", "wynwood"],
+[1, "Solano Grand EC", "Senja Close, Bukit Panjang", "West", 23, "99-year", "About 300", "Jelapang LRT", "Booking 13 February 2027", "solano"],
+[1, "One Chuan Grove", "Chuan Grove, Serangoon", "North", 19, "99-year", "1,056", "Lorong Chuan", "Preview 13 February 2027", "chuan-grove"],
+[1, "Telok Blangah Road project (name to come)", "Telok Blangah Road", "Central", 4, "", "741", "Telok Blangah", "Preview May 2027", "telok-blangah"],
+[1, "Lentor Signature", "Lentor", "North", 26, "99-year", "About 550", "Lentor", "Preview 20 February 2027"],
+[1, "Upper Thomson Residences", "Upper Thomson Road", "North", 26, "99-year", "595", "Springleaf", "Preview May 2027"],
+[1, "Langdon Heights", "Dover Drive", "West", 5, "", "626", "", "Launch April or May 2027", "langdon"],
+[1, "Dorset Gardens", "Dorset Road", "Central", 8, "99-year", "425", "Farrer Park", "Preview March 2027"],
+[1, "The River Opus", "River Valley Road", "Central", 10, "999-year", "About 407", "Great World", "Launch February 2027", "river-opus"],
+[1, "Clovelle of Woodlands EC", "Woodlands Drive 17", "North", 25, "99-year", "About 570", "Woodlands South", "2027, date not set"],
+[1, "Fablewoode Residences EC", "Sembawang Road", "North", 27, "99-year", "About 265", "Canberra", "Early 2027, date not set"],
+[1, "Impressions at Dairy Farm", "Dairy Farm Walk", "West", 23, "99-year", "About 480", "Hillview", "Preview July 2027", "dairy-farm"]
+];
+let up='';
+const wa=t=>'https://wa.me/6596942445?text='+encodeURIComponent(t);
+const askFor=(u,n)=>wa(u?`Hi Yuna, I'd like to know when I can see the preview of ${n}.`:`Hi Yuna, I'd like to book a showflat appointment for ${n}.\nPreferred day and time: `);
+const bar=document.querySelector('.bar a'), rep=[bar.textContent,bar.href];
+const barSet=()=>{const nl=location.hash==='#new-launches';bar.textContent=!nl?rep[0]:up?'Ask about the preview':'Book showflat appointment';bar.href=!nl?rep[1]:wa(up?"Hi Yuna, I'd like to know when I can see an upcoming project. The project I'm interested in: ":"Hi Yuna, I'd like to book a showflat appointment. Project: \nPreferred day and time: ")};
+// The projects shown first in each tab. The rest appear after "See all".
+const picks=["Lucerne Grand","Narra Residences","Coastal Cabana EC","ELTA","Lentor Gardens Residences","Hudson Place Residences","Bedok Rise Residences","Chencharu Central Residences","Wynwood Grand EC","Solano Grand EC","One Chuan Grove","Lentor Signature"];
+let every=false;
+const list=()=>{
+  const stage=homes.filter(h=>h[0]===+!!up), r=every?$('area').value:'', got=stage.filter(h=>every?!r||h[3]===r:picks.includes(h[1]));
+  $('arl').hidden=!every;$('all').textContent=every?'Show my picks only':`See all ${stage.length} projects`;
+  $('nlh').textContent=up?'Upcoming projects':'New launches';
+  $('nll').textContent=up?'Message me for a pass to see the preview.':'Message me for current prices, floor plans and the units still available.';
+  barSet();
+  $('found').textContent=!every?`${got.length} picks for HDB upgraders`:got.length?got.length+(got.length===1?' project':' projects'):'No projects in this region right now. Try another region.';
+  $('homes').innerHTML=got.map(([u,n,a,,d,t,q,m,x,g])=>{
+    const w=askFor(u,n), q2=wa(`Hi Yuna, I'd like to know more about ${n}. I may need to sell my flat first.`), f=(k,v,c='')=>v?`<div${c}><dt>${k}</dt><dd>${v}</dd></div>`:'';
+    const site=/telok|langdon/.test(g), park=g==='dairy-farm', alt=site?`Aerial view with the ${n} site marked in red`:park?'Greenery near Dairy Farm, illustration':`${n}, artist's impression`;
+    return `<li${u?' class="up"':''}>${g?`<figure><img src="img/launch/${g}.jpg" width="800" height="400" loading="lazy" alt="${alt}"><figcaption>${site?'Site marked in red':park?'Area illustration':"Artist's impression"}</figcaption></figure>`:''}<span class="k">${u?'Pending approval for sale':x||'On sale now'}</span><h2>${n}</h2><p class="a">${a}, District ${d}</p><dl>${f('Homes',q)}${f('Tenure',t)}${f('Nearest station',m,' class="w"')}${u?f('Developer target',x,' class="w"'):''}</dl><a class="btn" href="${w}">${u?'Ask about the preview':'Book showflat appointment'}</a><a class="ask" href="${q2}">Ask a question</a></li>`}).join('');
+};
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{up=b.dataset.t;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));list()}));
+$('area').addEventListener('change',list);list();
+$('all').addEventListener('click',()=>{every=!every;$('area').value='';list();$('found').scrollIntoView({block:'center',behavior:still?'auto':'smooth'})});
 
-  function setIntelOffsets() {
-    const headerH = header.offsetHeight;
-    document.documentElement.style.setProperty('--intel-tabs-top', headerH + 'px');
-  }
-  setIntelOffsets();
-  window.addEventListener('resize', setIntelOffsets);
-
-  intelTabs.forEach(tab => {
-    tab.addEventListener('click', (e) => {
-      e.preventDefault();
-      const id = tab.getAttribute('href').slice(1);
-      const target = document.getElementById(id);
-      if (!target) return;
-      const intelTabsEl = document.querySelector('.intel-tabs');
-      const offset = header.offsetHeight + (intelTabsEl ? intelTabsEl.offsetHeight : 0) + 24;
-      const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-      window.scrollTo({ top, behavior: 'smooth' });
-      history.replaceState(null, '', '#' + id);
-    });
-  });
-
-  if (intelPanels.length) {
-    const spyObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const key = entry.target.id.replace('panel-', '');
-          intelTabs.forEach(t => t.classList.toggle('active', t.dataset.tab === key));
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-    intelPanels.forEach(p => spyObserver.observe(p));
-  }
-
-  // Rates "as of" date
-  const ratesDateEl = document.getElementById('ratesDate');
-  if (ratesDateEl) {
-    ratesDateEl.textContent = new Date().toLocaleDateString('en-SG', { month: 'long', year: 'numeric' });
-  }
-
-  // Mortgage calculator
-  const sgd = n => 'S$' + Math.round(n).toLocaleString('en-SG');
-  const priceInput = document.getElementById('calcPrice');
-  const downInput = document.getElementById('calcDown');
-  const rateInput = document.getElementById('calcRate');
-  const tenureInput = document.getElementById('calcTenure');
-
-  function calcMortgage() {
-    const price = Number(priceInput.value);
-    const downPct = Number(downInput.value);
-    const annualRate = Number(rateInput.value);
-    const years = Number(tenureInput.value);
-
-    document.getElementById('calcPriceVal').textContent = sgd(price);
-    document.getElementById('calcDownVal').textContent = downPct + '%';
-    document.getElementById('calcRateVal').textContent = annualRate.toFixed(2) + '%';
-    document.getElementById('calcTenureVal').textContent = years + ' yrs';
-
-    const loanAmount = price * (1 - downPct / 100);
-    const monthlyRate = annualRate / 100 / 12;
-    const numPayments = years * 12;
-
-    let monthly;
-    if (monthlyRate === 0) {
-      monthly = loanAmount / numPayments;
-    } else {
-      monthly = loanAmount * monthlyRate * Math.pow(1 + monthlyRate, numPayments) /
-                (Math.pow(1 + monthlyRate, numPayments) - 1);
-    }
-    const totalRepayment = monthly * numPayments;
-    const totalInterest = totalRepayment - loanAmount;
-
-    document.getElementById('resLoan').textContent = sgd(loanAmount);
-    document.getElementById('resMonthly').textContent = sgd(monthly);
-    document.getElementById('resInterest').textContent = sgd(totalInterest);
-    document.getElementById('resTotal').textContent = sgd(totalRepayment);
-  }
-
-  [priceInput, downInput, rateInput, tenureInput].forEach(input => {
-    if (input) input.addEventListener('input', calcMortgage);
-  });
-  if (priceInput) calcMortgage();
-
-  // Live Transactions (fetched from the Netlify function proxying URA's API)
-  (function initLiveTransactions() {
-    const tbody = document.getElementById('txnBody');
-    if (!tbody) return;
-
-    const statusEl = document.getElementById('txnStatus');
-    const metaEl = document.getElementById('txnMeta');
-    const searchInput = document.getElementById('txnSearch');
-    const DEFAULT_ROWS_SHOWN = 8;
-    const MAX_ROWS_SHOWN = 200;
-    let allRows = [];
-
-    const sgd = n => (isFinite(n) ? 'S$' + Math.round(n).toLocaleString('en-SG') : '—');
-
-    function formatContractDate(mmyy) {
-      if (!mmyy || mmyy.length !== 4) return '—';
-      const months = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      const m = months[parseInt(mmyy.slice(0, 2), 10)] || mmyy.slice(0, 2);
-      return `${m} 20${mmyy.slice(2, 4)}`;
-    }
-
-    function showStatus(text) {
-      statusEl.textContent = text;
-      statusEl.style.display = 'block';
-      tbody.innerHTML = '';
-    }
-
-    function renderRows(rows, totalCount) {
-      if (!rows.length) {
-        showStatus('No matching transactions found.');
-        metaEl.textContent = '';
-        return;
-      }
-      statusEl.style.display = 'none';
-      const isSearching = searchInput.value.trim().length > 0;
-      const limit = isSearching ? MAX_ROWS_SHOWN : DEFAULT_ROWS_SHOWN;
-      const shown = rows.slice(0, limit);
-      tbody.innerHTML = shown.map(r => `
-        <tr>
-          <td>${r.project}</td>
-          <td>${r.district}</td>
-          <td>${sgd(r.price)}</td>
-          <td>${r.area ? r.area.toLocaleString('en-SG') + ' sqm' : '—'}</td>
-          <td>${r.psf ? sgd(r.psf) : '—'}</td>
-          <td>${formatContractDate(r.contractDate)}</td>
-        </tr>
-      `).join('');
-      let meta = `Showing ${shown.length} of ${totalCount} transaction${totalCount === 1 ? '' : 's'}`;
-      if (!isSearching && totalCount > shown.length) {
-        meta += ' — search by project name to see more';
-      }
-      if (totalCount === allRows.length && totalAvailable > allRows.length) {
-        meta += ` (most recent of ${totalAvailable.toLocaleString('en-SG')} total this period)`;
-      }
-      metaEl.textContent = meta;
-    }
-
-    let totalAvailable = 0;
-
-    async function loadTransactions() {
-      showStatus('Loading latest transactions…');
-      try {
-        const res = await fetch('/.netlify/functions/ura');
-        const payload = await res.json();
-        if (!res.ok) throw new Error(payload.error || `Request failed (${res.status})`);
-
-        // The function already flattens, sorts (newest first), and trims
-        // this server-side, so the browser only handles a small payload.
-        totalAvailable = payload.total || 0;
-        allRows = (payload.transactions || []).map(t => {
-          const area = Number(t.area);
-          const price = Number(t.price);
-          const psf = (isFinite(area) && area > 0 && isFinite(price)) ? price / (area * 10.7639) : null;
-          return {
-            project: t.project || 'Unknown Project',
-            district: t.district || '—',
-            price: isFinite(price) ? price : null,
-            area: isFinite(area) ? area : null,
-            psf,
-            contractDate: t.contractDate || '',
-          };
-        });
-
-        if (!allRows.length) {
-          showStatus('No transaction data available right now.');
-          return;
-        }
-
-        renderRows(allRows, allRows.length);
-      } catch (err) {
-        showStatus('Unable to load live transaction data right now. Please try again later.');
-        metaEl.textContent = '';
-        console.error('URA transactions error:', err);
-      }
-    }
-
-    searchInput.addEventListener('input', () => {
-      const q = searchInput.value.trim().toLowerCase();
-      const filtered = q ? allRows.filter(r => r.project.toLowerCase().includes(q)) : allRows;
-      renderRows(filtered, filtered.length);
-    });
-
-    loadTransactions();
-  })();
-
-  // Video gallery: click to play inline, pause others when one starts
-  const videoCards = document.querySelectorAll('.video-card');
-  videoCards.forEach(card => {
-    const video = card.querySelector('video');
-    const overlay = card.querySelector('.video-overlay');
-    overlay.addEventListener('click', () => {
-      videoCards.forEach(other => {
-        if (other !== card) {
-          other.classList.remove('playing');
-          other.querySelector('video').pause();
-        }
-      });
-      card.classList.add('playing');
-      video.controls = true;
-      video.play();
-    });
-    video.addEventListener('pause', () => {
-      if (video.currentTime === 0) card.classList.remove('playing');
-    });
-  });
-
-  // Contact form — submits to Netlify Forms so messages actually reach Yuna
-  const form = document.getElementById('contactForm');
-  const formMsg = document.getElementById('formMsg');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    formMsg.textContent = 'Sending…';
-    const body = new URLSearchParams(new FormData(form)).toString();
-    fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body,
-    })
-      .then((res) => {
-        if (!res.ok) throw new Error('Submission failed');
-        formMsg.textContent = "Thank you — I'll be in touch within 24 hours.";
-        form.reset();
-      })
-      .catch(() => {
-        formMsg.textContent = 'Something went wrong sending your message — please email me directly instead.';
-      });
-  });
+const nav=$('nav'), shut=()=>{nav.classList.remove('open');$('menu').setAttribute('aria-expanded','false')};
+$('menu').addEventListener('click',()=>$('menu').setAttribute('aria-expanded',nav.classList.toggle('open')));
+const route=()=>{
+  const id=location.hash.slice(1), nl=id==='new-launches', was=$('top').hidden;
+  $('top').hidden=nl;$('new-launches').hidden=!nl;shut();barSet();
+  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('here',nl&&a.hash==='#new-launches'));
+  if(nl)scrollTo({top:0,behavior:'instant'});
+  else if(was)(id&&$(id)||$('top')).scrollIntoView({behavior:'instant'});
+};
+addEventListener('hashchange',route);nav.addEventListener('click',shut);route();
+}
 </script>
-
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
