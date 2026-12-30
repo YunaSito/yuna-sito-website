@@ -221,12 +221,10 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
 </section>
 <section class="band" id="tours">
   <h2>Home tours</h2>
-  <p class="lead">Take a look inside some of the homes and showflats I have filmed.</p>
+  <p class="lead">Take a look inside some of the homes I have filmed.</p>
   <ul class="tours">
     <li><div class="vb"><video src="video/landed.mp4" poster="video/landed.jpg" width="368" height="640" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the Landed house home tour"></button></div><h3>Landed house</h3><p>Designer home</p></li>
     <li><div class="vb"><video src="video/one-amber.mp4" poster="video/one-amber.jpg" width="368" height="480" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the One Amber home tour"></button></div><h3>One Amber</h3><p>Penthouse, District 15</p></li>
-    <li><div class="vb"><video src="video/narra.mp4" poster="video/narra.jpg" width="368" height="640" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the Narra Residences home tour"></button></div><h3>Narra Residences</h3><p>Showflat, Dairy Farm Walk</p></li>
-    <li><div class="vb"><video src="video/sora.mp4" poster="video/sora.jpg" width="576" height="1024" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the Sora home tour"></button></div><h3>Sora</h3><p>Showflat, Yuan Ching Road</p></li>
   </ul>
   <p style="margin-top:28px"><a href="https://www.instagram.com/yuna_sito555/">See more tours on Instagram</a></p>
 </section>
@@ -286,7 +284,7 @@ footer mark{background:var(--sand);color:var(--ink);padding:2px 8px;border-radiu
 #new-launches{min-height:70vh}
 .tools{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end;margin:32px 0 10px}.tools label{flex:1 1 200px;max-width:320px}
 .seg{display:flex;border:1px solid var(--deep);border-radius:3px;overflow:hidden}.seg button{font:inherit;font-size:15px;font-weight:700;min-height:48px;padding:0 18px;border:0;background:none;color:var(--ink);cursor:pointer}.seg button+button{border-left:1px solid var(--deep)}.seg [aria-pressed=true]{background:var(--deep);color:#fff}
-.tours{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.vb{position:relative;aspect-ratio:9/16;background:#14201b;border-radius:3px;overflow:hidden}.vb video{display:block;width:100%;height:100%;object-fit:cover}.vb video[controls]{object-fit:contain}.play{position:absolute;inset:0;width:100%;border:0;background:#14201b33;cursor:pointer}.play::before{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff}.play::after{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border:solid transparent;border-width:11px 0 11px 18px;border-left-color:var(--deep)}.play:hover{background:#14201b00}.play:focus-visible{outline:3px solid #d58650;outline-offset:-5px}.tours h3{margin:14px 0 2px}.tours p{color:var(--soft)}
+.tours{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}.vb{position:relative;aspect-ratio:9/16;background:#14201b;border-radius:3px;overflow:hidden}.vb video{display:block;width:100%;height:100%;object-fit:cover}.vb video[controls]{object-fit:contain}.play{position:absolute;inset:0;width:100%;border:0;background:#14201b33;cursor:pointer}.play::before{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff}.play::after{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border:solid transparent;border-width:11px 0 11px 18px;border-left-color:var(--deep)}.play:hover{background:#14201b00}.play:focus-visible{outline:3px solid #d58650;outline-offset:-5px}.tours h3{margin:14px 0 2px}.tours p{color:var(--soft)}
 @media(max-width:960px){.tours{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:-20px;padding:0 20px 8px;gap:14px}.tours li{flex:0 0 min(62vw,260px);scroll-snap-align:center}}
 #homes{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 #homes li{background:var(--pale);border-radius:3px;padding:24px;display:flex;flex-direction:column}#homes li.up{background:none;border:1px solid #a99d8e}
