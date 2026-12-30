@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Yuna Sito, HDB upgrader agent</title>
-<meta name="claude:search" content="A property agent's website for HDB owners in Singapore who want to upgrade to a condo, a new launch or a bigger flat. Visitors swipe through a sample report in a self-playing slider, estimate the cash proceeds from selling their flat in a calculator, browse new launch and upcoming condos in a separate tab, read common questions and request the report on WhatsApp. Warm stone and forest green with a serif headline. Also known as a real estate landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Upgrading from your HDB flat? Ask Yuna Sito of ERA for a personal report with your estimated value, nearby sales and a sell and buy timeline.">
 <meta property="og:title" content="Your HDB took you this far. Let us plan what comes next.">
@@ -53,7 +52,7 @@ header .btn{min-height:44px;padding:8px 18px;font-size:15px}
 </style>
 <header>
   <b><a href="#top">Yuna Sito</a></b>
-  <nav aria-label="Main" id="nav"><a href="#numbers">Calculator</a><a href="#report">Your report</a><a href="#routes">Upgrade routes</a><a href="#new-launches">New launches</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main" id="nav"><a href="#numbers">Calculator</a><a href="#report">Your report</a><a href="#routes">Upgrade routes</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
   <a class="btn" href="#contact">Get my report</a>
   <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
@@ -67,7 +66,7 @@ header .btn{min-height:44px;padding:8px 18px;font-size:15px}
   </div>
   <img src="img/yuna.jpg" width="659" height="895" alt="Yuna Sito, property consultant">
 </section>
-<div class="trust"><div><b>ERA Singapore</b>Property consultant</div><div><b>24 areas</b>closed across Singapore</div><div><b>Top 50 Achievers</b>Kenny Neo Advisory</div><div><b>Top 100 of 4,000+ agents</b>Preeminent Group, Singapore's largest real estate group and #1 champion group in ERA</div></div>
+<div class="trust"><div><b>ERA Singapore</b>Property consultant</div><div><b>24 areas</b>closed across Singapore</div><div><b>Top 50 Achievers</b>Kenny Neo Advisory</div><div><b>Top 100 of 4,000+ agents</b>Preeminent Group</div></div>
 
 <style>
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px;align-items:start}
@@ -133,9 +132,8 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
       <li><button type="button" class="pg" aria-label="Enlarge page 3: Price trend"><img src="img/report-3.jpg" width="1600" height="900" alt="Sample report page 3: Price trend"></button><p><strong>Price trend</strong><br>How prices have moved over time</p></li>
       <li><button type="button" class="pg" aria-label="Enlarge page 4: Sell and buy timeline"><img src="img/report-4.jpg" width="1600" height="900" alt="Sample report page 4: Sell and buy timeline"></button><p><strong>Sell and buy timeline</strong><br>Your sale and purchase dates on one chart</p></li>
       <li><button type="button" class="pg" aria-label="Enlarge page 5: HDB sale steps"><img src="img/report-5.jpg" width="1600" height="900" alt="Sample report page 5: HDB sale steps"></button><p><strong>HDB sale steps</strong><br>From option to keys handover</p></li>
-      <li><button type="button" class="pg" aria-label="Enlarge page 6: Condo purchase steps"><img src="img/report-6.jpg" width="1600" height="900" alt="Sample report page 6: Condo purchase steps"></button><p><strong>Condo purchase steps</strong><br>From option to keys collection</p></li>
     </ul>
-    <div class="ctl"><button type="button" id="prev" aria-label="Previous page">&#8592;</button><button type="button" id="nxt" aria-label="Next page">&#8594;</button><span id="count">1 of 6</span><button type="button" id="play">Pause</button></div>
+    <div class="ctl"><button type="button" id="prev" aria-label="Previous page">&#8592;</button><button type="button" id="nxt" aria-label="Next page">&#8594;</button><span id="count">1 of 5</span><button type="button" id="play">Pause</button></div>
     <p style="margin-top:12px;font-size:14px;color:#d3dcd8">Sample only. Figures, dates and trends will differ for your flat. Tap a page to enlarge it.</p>
   </div>
   <dialog id="big" aria-label="Enlarged report page"><form method="dialog"><strong id="bigt"></strong><button>Close</button></form><div tabindex="0"><img id="bigi" alt=""></div></dialog>
@@ -227,7 +225,6 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
     <li><div class="vb"><video src="video/landed.mp4" poster="video/landed.jpg" width="368" height="640" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the Landed house home tour"></button></div><h3>Landed house</h3><p>Designer home</p></li>
     <li><div class="vb"><video src="video/one-amber.mp4" poster="video/one-amber.jpg" width="368" height="480" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the One Amber home tour"></button></div><h3>One Amber</h3><p>Penthouse, District 15</p></li>
     <li><div class="vb"><video src="video/narra.mp4" poster="video/narra.jpg" width="720" height="1280" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the Narra Residences video"></button></div><h3>Narra Residences</h3><p>New launch, Dairy Farm Walk</p></li>
-    <li><div class="vb"><video src="video/river-opus.mp4" poster="video/river-opus.jpg" width="576" height="1024" preload="none" playsinline></video><button type="button" class="play" aria-label="Play the The River Opus video"></button></div><h3>The River Opus</h3><p>Upcoming, River Valley Road. Pending approval for sale</p></li>
   </ul>
   <p style="margin-top:28px"><a href="https://www.instagram.com/yuna_sito555/">See more tours on Instagram</a></p>
 </section>
@@ -298,21 +295,6 @@ footer mark{background:var(--sand);color:var(--ink);padding:2px 8px;border-radiu
 .also{margin-top:48px;background:var(--deep);color:#fff;border-radius:3px;padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}.also p{color:#cfdad5;margin-top:8px}.also h3{font-family:var(--serif);font-weight:600;font-size:28px}.also .btn{background:var(--sand);color:var(--ink)}
 @media(max-width:960px){#homes{grid-template-columns:1fr 1fr}}@media(max-width:620px){#homes{grid-template-columns:minmax(0,1fr)}.seg{width:100%}.seg button{flex:1;padding:0 8px}.tools label{max-width:none}}
 </style>
-<section class="band" id="new-launches" hidden>
-  <h1 id="nlh">New launches</h1>
-  <p class="lead" id="nll"></p>
-  <p class="first">Not sure what you can afford after selling? <a href="#contact">Get your report first</a></p>
-  <div class="tools">
-    <div class="seg" role="group" aria-label="Stage"><button type="button" data-t="" aria-pressed="true">On sale now</button><button type="button" data-t="1" aria-pressed="false">Coming up</button></div>
-    <label for="area" id="arl" hidden>Region<select id="area"><option value="">All regions</option><option value="North">North and north-east</option><option>East</option><option>West</option><option>Central</option></select></label>
-    <a class="btn" href="https://wa.me/6596942445?text=Hi%20Yuna%2C%20I%27d%20like%20to%20book%20a%20showflat%20appointment.%20Project%3A%20%0APreferred%20day%20and%20time%3A%20">Book showflat appointment</a>
-  </div>
-  <p id="found" aria-live="polite" style="font-weight:700;margin-top:28px"></p>
-  <ul id="homes"></ul>
-  <p class="more"><button type="button" class="line" id="all"></button></p>
-  <p class="note" style="margin-top:24px;max-width:85ch">Newest update first, as at 29 December 2026. Unit counts, dates and availability can change, and buyers should confirm them against the developer's documents. Executive condos have their own HDB eligibility rules, including an income ceiling.</p>
-  <div class="also"><div><h3>Selling your flat to buy one of these?</h3><p>See what your flat could sell for, and how the two timelines fit together.</p></div><a class="btn" href="#contact">Get my flat's report</a></div>
-</section>
 <footer>
   <p><strong>Yuna Sito</strong><br>CEA registration no. R071262D<br>ERA Realty Network Pte Ltd, licence no. L3002382K<br>+65 9694 2445</p>
   <p>General information, not financial, tax or legal advice. Property rules and rates change. Content checked December 2026; please confirm with HDB, IRAS, CPF Board and your bank before you commit.</p>
@@ -367,81 +349,13 @@ const eye2=new IntersectionObserver(x=>{inview=x[0].isIntersecting},{threshold:.
 setInterval(()=>{if(tour&&inview&&!document.hidden){light((town+1)%tn.length);if(++hops>=tn.length)tour=false}},2200);
 light(0);
 
-// New launches, newest update first. Each line: 0 = on sale or 1 = coming up, name, road, region, district, tenure, homes, nearest station, status or target date, then an optional photo name (img/launch/NAME.jpg, 800 x 400).
-// Move a project from 1 to 0 only once it is approved for sale. Delete a line to take a project down.
-const homes=[
-[0, "The Sen", "De Souza Avenue", "West", 21, "99-year", "347", "", "", "the-sen"],
-[0, "Amberwood at Holland", "Holland Link", "Central", 10, "99-year", "212", "King Albert Park", "", "amberwood"],
-[0, "Lucerne Grand", "Lakeside Drive", "West", 22, "99-year", "570", "Lakeside", ""],
-[0, "Sora", "Yuan Ching Road", "West", 22, "99-year", "440", "", ""],
-[0, "Narra Residences", "Dairy Farm Walk", "West", 23, "99-year", "540", "Hillview", "", "narra"],
-[0, "The Myst", "Upper Bukit Timah Road", "West", 23, "99-year", "408", "Cashew", "Last few units"],
-[0, "The Hillshore", "Pasir Panjang Road", "West", 5, "Freehold", "59", "Haw Par Villa", ""],
-[0, "Coastal Cabana EC", "Jalan Loyang Besar, Pasir Ris", "East", 17, "99-year", "748", "Pasir Ris", "", "coastal-cabana"],
-[0, "ELTA", "Clementi Avenue 1", "West", 5, "99-year", "501", "Clementi", "", "elta"],
-[0, "Promenade Peak", "Zion Road", "Central", 3, "99-year", "596", "Great World", ""],
-[0, "Lentor Gardens Residences", "Lentor", "North", 26, "99-year", "499", "Lentor", ""],
-[0, "Hudson Place Residences", "Media Circle", "West", 5, "99-year", "327", "one-north", ""],
-[0, "The Collective at One Sophia", "Sophia Road", "Central", 9, "99-year", "367", "Dhoby Ghaut", ""],
-[0, "River Modern", "River Valley Green", "Central", 9, "99-year", "455", "Great World", ""],
-[0, "Penrith", "Margaret Drive", "Central", 3, "99-year", "462", "Queenstown", "Last few units"],
-[0, "Aurea", "Beach Road", "Central", 7, "99-year", "188", "", ""],
-[0, "Vela Bay", "Bayshore Road", "East", 16, "99-year", "515", "Bayshore", ""],
-[0, "Thomson Reserve", "Bright Hill Drive", "Central", 20, "99-year", "1,268", "Upper Thomson", ""],
-[0, "Grand Dunman", "Dunman Road", "East", 15, "99-year", "1,008", "Dakota", ""],
-[1, "Bedok Rise Residences", "Bedok Rise", "East", 16, "99-year", "374", "Tanah Merah", "Preview 20 February 2027"],
-[1, "Chencharu Central Residences", "Chencharu Close, Yishun", "North", 27, "99-year", "875", "Khatib", "Preview 16 January 2027", "chencharu"],
-[1, "Wynwood Grand EC", "Woodlands Drive 17", "North", 25, "99-year", "430", "Woodlands South", "Applications close 8 January, booking 16 January 2027", "wynwood"],
-[1, "Solano Grand EC", "Senja Close, Bukit Panjang", "West", 23, "99-year", "About 300", "Jelapang LRT", "Booking 13 February 2027", "solano"],
-[1, "One Chuan Grove", "Chuan Grove, Serangoon", "North", 19, "99-year", "1,056", "Lorong Chuan", "Preview 13 February 2027", "chuan-grove"],
-[1, "Telok Blangah Road project (name to come)", "Telok Blangah Road", "Central", 4, "", "741", "Telok Blangah", "Preview May 2027", "telok-blangah"],
-[1, "Lentor Signature", "Lentor", "North", 26, "99-year", "About 550", "Lentor", "Preview 20 February 2027"],
-[1, "Upper Thomson Residences", "Upper Thomson Road", "North", 26, "99-year", "595", "Springleaf", "Preview May 2027"],
-[1, "Langdon Heights", "Dover Drive", "West", 5, "", "626", "", "Launch April or May 2027", "langdon"],
-[1, "Dorset Gardens", "Dorset Road", "Central", 8, "99-year", "425", "Farrer Park", "Preview March 2027"],
-[1, "The River Opus", "River Valley Road", "Central", 10, "999-year", "About 407", "Great World", "Launch February 2027", "river-opus"],
-[1, "Clovelle of Woodlands EC", "Woodlands Drive 17", "North", 25, "99-year", "About 570", "Woodlands South", "2027, date not set"],
-[1, "Fablewoode Residences EC", "Sembawang Road", "North", 27, "99-year", "About 265", "Canberra", "Early 2027, date not set"],
-[1, "Impressions at Dairy Farm", "Dairy Farm Walk", "West", 23, "99-year", "About 480", "Hillview", "Preview July 2027", "dairy-farm"]
-];
-let up='';
-const wa=t=>'https://wa.me/6596942445?text='+encodeURIComponent(t);
-const askFor=(u,n)=>wa(u?`Hi Yuna, I'd like to know when I can see the preview of ${n}.`:`Hi Yuna, I'd like to book a showflat appointment for ${n}.\nPreferred day and time: `);
-const bar=document.querySelector('.bar a'), rep=[bar.textContent,bar.href];
-const barSet=()=>{const nl=location.hash==='#new-launches';bar.textContent=!nl?rep[0]:up?'Ask about the preview':'Book showflat appointment';bar.href=!nl?rep[1]:wa(up?"Hi Yuna, I'd like to know when I can see an upcoming project. The project I'm interested in: ":"Hi Yuna, I'd like to book a showflat appointment. Project: \nPreferred day and time: ")};
-// The projects shown first in each tab. The rest appear after "See all".
-const picks=["Lucerne Grand","Narra Residences","Coastal Cabana EC","ELTA","Lentor Gardens Residences","Hudson Place Residences","Bedok Rise Residences","Chencharu Central Residences","Wynwood Grand EC","Solano Grand EC","One Chuan Grove","Lentor Signature"];
-let every=false;
-const list=()=>{
-  const stage=homes.filter(h=>h[0]===+!!up), r=every?$('area').value:'', got=stage.filter(h=>every?!r||h[3]===r:picks.includes(h[1]));
-  $('arl').hidden=!every;$('all').textContent=every?'Show my picks only':`See all ${stage.length} projects`;
-  $('nlh').textContent=up?'Upcoming projects':'New launches';
-  $('nll').textContent=up?'Message me for a pass to see the preview.':'Message me for current prices, floor plans and the units still available.';
-  barSet();
-  $('found').textContent=!every?`${got.length} picks for HDB upgraders`:got.length?got.length+(got.length===1?' project':' projects'):'No projects in this region right now. Try another region.';
-  $('homes').innerHTML=got.map(([u,n,a,,d,t,q,m,x,g])=>{
-    const w=askFor(u,n), q2=wa(`Hi Yuna, I'd like to know more about ${n}. I may need to sell my flat first.`), f=(k,v,c='')=>v?`<div${c}><dt>${k}</dt><dd>${v}</dd></div>`:'';
-    const site=/telok|langdon/.test(g), park=g==='dairy-farm', alt=site?`Aerial view with the ${n} site marked in red`:park?'Greenery near Dairy Farm, illustration':`${n}, artist's impression`;
-    return `<li${u?' class="up"':''}>${g?`<figure><img src="img/launch/${g}.jpg" width="800" height="400" loading="lazy" alt="${alt}"><figcaption>${site?'Site marked in red':park?'Area illustration':"Artist's impression"}</figcaption></figure>`:''}<span class="k">${u?'Pending approval for sale':x||'On sale now'}</span><h2>${n}</h2><p class="a">${a}, District ${d}</p><dl>${f('Homes',q)}${f('Tenure',t)}${f('Nearest station',m,' class="w"')}${u?f('Developer target',x,' class="w"'):''}</dl><a class="btn" href="${w}">${u?'Ask about the preview':'Book showflat appointment'}</a><a class="ask" href="${q2}">Ask a question</a></li>`}).join('');
-};
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{up=b.dataset.t;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));list()}));
-// Home tours: tap to play, and only one plays at a time. Leaving the first page stops it.
+// Home tours: tap to play, and only one plays at a time.
 const vids=[...document.querySelectorAll('.tours video')];
 vids.forEach(v=>{const b=v.nextElementSibling;b.addEventListener('click',()=>{v.controls=true;b.hidden=true;v.play().catch(()=>{});v.focus()});v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause()));v.addEventListener('ended',()=>{v.controls=false;b.hidden=false;v.load()})});
-addEventListener('hashchange',()=>{if(location.hash==='#new-launches')vids.forEach(v=>v.pause())});
-$('area').addEventListener('change',list);list();
-$('all').addEventListener('click',()=>{every=!every;$('area').value='';list();$('found').scrollIntoView({block:'center',behavior:still?'auto':'smooth'})});
 
 const nav=$('nav'), shut=()=>{nav.classList.remove('open');$('menu').setAttribute('aria-expanded','false')};
 $('menu').addEventListener('click',()=>$('menu').setAttribute('aria-expanded',nav.classList.toggle('open')));
-const route=()=>{
-  const id=location.hash.slice(1), nl=id==='new-launches', was=$('top').hidden;
-  $('top').hidden=nl;$('new-launches').hidden=!nl;shut();barSet();
-  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('here',nl&&a.hash==='#new-launches'));
-  if(nl)scrollTo({top:0,behavior:'instant'});
-  else if(was)(id&&$(id)||$('top')).scrollIntoView({behavior:'instant'});
-};
-addEventListener('hashchange',route);nav.addEventListener('click',shut);route();
+nav.addEventListener('click',shut);
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
