@@ -141,12 +141,12 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
 
 <style>
 #routes{background:var(--pale)}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
+.three{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-top:40px}
 .three article{display:flex;flex-direction:column}
 .three img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px;margin-bottom:20px}
 .three q{quotes:none;font-weight:700;color:#86491f;margin:8px 0}
 .three p{color:var(--soft)}.three a{margin-top:auto;padding:14px 0 0;font-weight:700}
-@media(max-width:780px){.three{grid-template-columns:minmax(0,1fr);gap:44px}}
+@media(max-width:1040px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.three{grid-template-columns:minmax(0,1fr);gap:44px}}
 </style>
 <section class="band" id="routes">
   <h2>Where do you want to go next?</h2>
@@ -167,6 +167,11 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
       <h3>Bigger HDB flat</h3><q>Can I use my sale proceeds?</q>
       <p>For a resale flat, HDB's Enhanced Contra Facility lets you put your sale cash and refunded CPF towards the next flat when both deals run together.</p><a href="#contact">Plan my flat upgrade</a>
     </article>
+    <article>
+      <img src="img/route-bto.jpg" width="960" height="640" loading="lazy" alt="Modern HDB blocks around a garden in Singapore">
+      <h3>BTO flat</h3><q>When do I need to sell?</q>
+      <p>Next launch: February 2027, about 4,300 flats in Bishan, Tampines, Tengah and Toa Payoh. You must sell your flat within 6 months of getting your new keys. Need the sale money to pay for it? Start about 6 months before key collection.</p><a href="#contact">Plan my BTO timeline</a>
+    </article>
   </div>
   <p class="note" style="margin-top:28px">Photos are for illustration only and are not units for sale.</p>
 </section>
@@ -180,7 +185,7 @@ input,select,textarea{font:inherit;font-weight:500;font-size:16px;width:100%;min
   <h2>How we plan your upgrade</h2>
   <ol class="steps">
     <li><h3>Get your report</h3><p>We go through your value, nearby sales and timeline together, so you know where you stand.</p></li>
-    <li><h3>Choose the route</h3><p>Condo, new launch or bigger flat, based on what your report shows.</p></li>
+    <li><h3>Choose the route</h3><p>Condo, new launch, bigger flat or BTO, based on what your report shows.</p></li>
     <li><h3>Sell your flat</h3><p>Pricing, marketing, viewings and negotiation, with your next move in mind.</p></li>
     <li><h3>Buy and move</h3><p>Shortlisting, offer and paperwork, with the dates lined up.</p></li>
   </ol>
@@ -274,7 +279,7 @@ footer mark{background:var(--sand);color:var(--ink);padding:2px 8px;border-radiu
     <label for="town">Town<input id="town" placeholder="e.g. Punggol"></label>
     <label class="w" for="block">Block and street (optional)<input id="block" placeholder="Helps me look at sales near you"></label>
     <label for="mop">MOP status<select id="mop"><option value="">Choose one</option><option>Already reached</option><option>Within 12 months</option><option>More than a year away</option><option>Not sure</option></select></label>
-    <label for="goal">Next home<select id="goal"><option value="">Choose one</option><option>Resale condo</option><option>New launch condo</option><option>Bigger HDB flat</option><option>Not sure yet</option></select></label>
+    <label for="goal">Next home<select id="goal"><option value="">Choose one</option><option>Resale condo</option><option>New launch condo</option><option>Bigger HDB flat</option><option>BTO flat</option><option>Not sure yet</option></select></label>
     <label class="w" for="msg">Anything else?<textarea id="msg"></textarea></label>
     <a class="btn w" id="send" href="https://wa.me/6596942445">Request my report on WhatsApp</a>
     <small class="w">Nothing is sent or stored by this page. You send the message yourself in WhatsApp.</small>
